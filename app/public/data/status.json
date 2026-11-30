@@ -1,29 +1,32 @@
 {
  "seed": true,
  "usda": {
-  "updatedAt": "2026-11-29T17:57:38.298Z",
+  "updatedAt": "2026-11-30T00:26:22.668Z",
   "sources": {
    "boxedBeef": {
-    "ok": false,
-    "error": "no usable boxed beef report (see pipeline/raw)"
+    "ok": true,
+    "reportDate": "2026-11-27",
+    "cuts": 67,
+    "via": "USDA AMS LM_XB403 (PDF)"
    },
    "slaughter": {
-    "ok": false,
-    "error": "HTTP 403 for https://www.ams.usda.gov/mnreports/ams_3208.pdf"
+    "ok": true,
+    "reportDate": "2026-11-27"
    },
    "fedCattle": {
     "ok": false,
     "error": "no fed cattle rows"
    },
    "retail": {
-    "ok": false,
-    "error": "HTTP 403 for https://www.ams.usda.gov/mnreports/ams_3228.pdf"
+    "ok": true,
+    "reportDate": "2026-11-23",
+    "items": 140
    }
   }
  },
  "news": {
-  "updatedAt": "2026-11-29T17:57:49.562Z",
-  "added": 81,
+  "updatedAt": "2026-11-30T00:26:39.466Z",
+  "added": 82,
   "total": 200,
   "errors": {}
  }
