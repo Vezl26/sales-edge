@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T12:00:00Z",
-  "weekOf": "Nov 29",
+  "updatedAt": "2026-12-06T12:00:00Z",
+  "weekOf": "Dec 6",
   "takeaways": [
-    "BLS ground beef averaged $6.76/lb in October, about 2% below the August record of $6.92, but boneless round steak hit a record $10.11/lb.",
-    "Walmart U.S. comps rose 2.9% in Q3 with grocery up mid-single digits; Sam's Club cited prepared foods and fresh meat as growth drivers.",
-    "New York cocoa futures fell to a four-month low of $4,830/t on Nov 10, about 63% below the Dec 2024 peak, which could eventually ease chocolate costs.",
-    "Wells Fargo puts a Thanksgiving meal for ten at $78.93, down 0.4% from last year, so shoppers stayed price-sensitive into December.",
-    "No new DOJ beef-pricing development and no verified chain-specific ad or news for Kroger, Aldi, Wegmans, Foodtown, Price Chopper or Food Lion this run."
+    "Fortune (Dec 4) reports average uncooked ground beef topped $7/lb in 2026, a BLS record, and says economists expect high beef prices to persist, with no relief before 2028.",
+    "Kroger's Q3 identical sales (ex-fuel) grew only 0.1%, below the 0.6% analysts expected, and it cited 'lower prices for shoppers' as a margin drag.",
+    "New York cocoa futures held above $5,300/t on Dec 2, near one-month highs, as Ivory Coast dryness and a StoneX forecast of a 2026/27 deficit offset record-high ICE stocks.",
+    "Beef supply policy continues: USDA reopened a third Mexican cattle crossing on Oct 26 and scheduled a fourth for Nov 30, but economists quoted by Fortune say effects so far are limited.",
+    "Nothing verified this week for Walmart, Aldi, Wegmans, Food Lion/Giant, Price Chopper or Foodtown; no new DOJ retail beef-pricing development found."
   ],
   "chains": [
     {
@@ -14,15 +14,8 @@
       "items": [
         {
           "kind": "news",
-          "text": "Walmart U.S. comps excluding fuel rose 2.9% in Q3 FY2027; grocery comps grew mid-single digits on 1.4% like-for-like inflation, and e-commerce rose 23%.",
-          "source": "The Shelby Report, Nov 19",
-          "url": "https://theshelbyreport.com/2026/11/19/walmart-u-s-comps-rise-2-9-in-q3-as-e-commerce-grows-23/"
-        },
-        {
-          "kind": "trend",
-          "text": "Sam's Club U.S. comps rose 4.9%, with fresh-grocery growth from produce, floral, prepared foods, bakery and fresh meat.",
-          "source": "The Shelby Report, Nov 19",
-          "url": "https://theshelbyreport.com/2026/11/19/walmart-u-s-comps-rise-2-9-in-q3-as-e-commerce-grows-23/"
+          "text": "Nothing verified this week.",
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -31,8 +24,9 @@
       "items": [
         {
           "kind": "news",
-          "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "text": "Q3 (ended Nov 7) identical sales ex-fuel rose 0.1% vs 0.6% expected; gross margin fell partly on 'lower prices for shoppers.' Full-year identical-sales guidance now 'toward the low end' of 0.2-0.8%.",
+          "source": "StockAnalysis, Dec 3",
+          "url": "https://stockanalysis.com/news/kr-q3-fy2026-earnings-sales-outlook/"
         }
       ]
     },
@@ -42,7 +36,7 @@
         {
           "kind": "news",
           "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -52,7 +46,7 @@
         {
           "kind": "news",
           "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -62,7 +56,7 @@
         {
           "kind": "news",
           "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -72,7 +66,7 @@
         {
           "kind": "news",
           "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -82,7 +76,7 @@
         {
           "kind": "news",
           "text": "Nothing verified this week.",
-          "source": "searched Nov 29"
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -90,10 +84,9 @@
       "chain": "Other chains",
       "items": [
         {
-          "kind": "trend",
-          "text": "Wells Fargo's Thanksgiving report puts a meal for ten at $78.93, down 0.4% year over year, with turkey down 0.5% and prepared mashed potatoes up 1.3%.",
-          "source": "FOX Local via Fox 32 Chicago, Nov 19",
-          "url": "https://www.fox32chicago.com/news/thanksgiving-dinner-2026-how-much-you-can-save-using-store-brand-products"
+          "kind": "news",
+          "text": "Nothing verified this week.",
+          "source": "searched Dec 6"
         }
       ]
     },
@@ -108,15 +101,21 @@
         },
         {
           "kind": "price",
-          "text": "Boneless USDA Choice round steak hit a record $10.11/lb in October (+2.8% on the month), while sirloin steak slipped 1.8% to $13.85/lb and ground chuck rose 3.9% to $6.73.",
+          "text": "Boneless USDA Choice round steak hit a record $10.11/lb in October, while sirloin steak slipped 1.8% to $13.85/lb and ground chuck rose 3.9% to $6.73.",
           "source": "Beef Price Index (BLS data), Nov 28",
           "url": "https://beefpriceindex.com/cuts/"
         },
         {
+          "kind": "trend",
+          "text": "Fortune says ground beef topped $7/lb this year, a BLS record, and beef sales volume fell 0.3% in the 13 weeks through mid-July (Circana) after about 5% growth in each of the prior two years.",
+          "source": "Fortune, Dec 4",
+          "url": "https://fortune.com/2026/12/04/beef-prices-record-high-cattle-herd-shortage/"
+        },
+        {
           "kind": "news",
-          "text": "DOJ's beef probe letters (dated July 16) went to Kroger, Walmart, Publix, Albertsons, Aldi, Ahold Delhaize, Costco and Amazon, seeking prices, costs and margins. No newer development found; this is background from Sept 2.",
-          "source": "Newsweek, Sep 2",
-          "url": "https://www.newsweek.com/doj-probes-soaring-beef-prices-at-eight-major-stores-including-walmart-12393757"
+          "text": "USDA counted 28.45 million beef cows in July, the smallest July count on record, and expects 2027 beef production about 1% below 2026. USDA reopened a third Mexican cattle crossing Oct 26 and scheduled a fourth for Nov 30.",
+          "source": "Fortune, Dec 4",
+          "url": "https://fortune.com/2026/12/04/beef-prices-record-high-cattle-herd-shortage/"
         }
       ]
     },
@@ -125,17 +124,17 @@
       "items": [
         {
           "kind": "trend",
-          "text": "New York cocoa fell 4.45% to $4,892/t on Nov 10-11 after touching a four-month low of $4,830, versus a $12,931 peak in Dec 2024. I found no verified retail chocolate price data this week.",
-          "source": "Reuters via Business Recorder, Nov 11",
-          "url": "https://www.brecorder.com/news/40448316/cocoa-futures-hit-four-month-lows"
+          "text": "Cocoa futures traded above $5,300/t on Dec 2, near one-month highs, on Ivory Coast dryness; StoneX projects a 9.6% drop in 2026/27 output, though ICE stocks hit a 2.5-year high. No verified retail chocolate price data found this week.",
+          "source": "Trading Economics, Dec 2",
+          "url": "https://tradingeconomics.com/commodity/cocoa/news/606344"
         }
       ]
     }
   ],
   "talkingPoints": [
-    "Ground beef is near but slightly below its August record while round steak set a new high; ask distributors whether end users are shifting features toward ground and value cuts.",
-    "Walmart and Sam's are growing grocery on prepared foods and fresh meat; ask which prepared-food and beef items distributors see gaining at big-box accounts.",
-    "Cocoa is down sharply from its 2024 peak; ask distributors whether chocolate buyers are expecting lower costs or promo funding in 2027 planning.",
-    "Shoppers stayed price-sensitive through Thanksgiving; ask whether December features at their end users favor value cuts or ground beef."
+    "Ground beef is at or near record highs and volume is soft; ask distributors how end users are balancing ground beef features against margin and traffic.",
+    "Kroger's flat identical sales and price investment suggest tight retailer margins; ask distributors whether chains are pushing for deal funding or private-label beef and deli.",
+    "Cocoa has bounced back above $5,300/t with a possible 2026/27 deficit; ask whether chocolate buyers are locking in 2027 pricing or waiting.",
+    "With beef cow numbers at a record low and relief not expected before 2028, ask distributors how they are planning 2027 beef contracts and cut mix."
   ]
 }
