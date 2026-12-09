@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T05:00:04.979Z",
+ "updatedAt": "2026-12-09T05:54:18.161Z",
  "topics": [
   {
    "id": "beef",
@@ -39,6 +39,24 @@
   }
  ],
  "items": [
+  {
+   "title": "News | IFM sells Perth Coles to Victorian investor for $26.9 million",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVRJdFU4R3p1U1FRVmZuSnlvb1IwZnM5aFJ6UE8tbklkVDhudFBlMWVnS0g1TEtCLVVxNU5Gc2tPWnpFbm1ueEJmS0RyVVZNT3V2UEN0SDhya01qRkRib2pHcFY5QXFxYy1tSHB2d2JXNF9ybHR0ZG9RZ3ZPZGhGdUh0OWdaWjcyM01xX2JYZFNyMnhscU55c2JiWUxOVWVkeTkzSQ?oc=5",
+   "source": "CoStar",
+   "date": "2026-12-09T05:26:31.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Rethinking Food and Beverage Innovation for 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHJPN0ZkaXNuV2RzUEVfamgzNlNKemVDYTNLaE1RdDc3a3k5dEdTM3JMQWJpY0NrZ1JvcHg1cDNfMGR6VGhmSGFvM2x1Nl9jTllCWE9VWEZGUG9PTi1RTVFyZDE1SF9OXzNVM0ZQeW02YmM3TFhqZjBuVWFBV2tpMTZjV2c4cUl4eU56M1pyQ3FxUzdqRFVsWC13?oc=5",
+   "source": "Prepared Foods",
+   "date": "2026-12-09T05:00:00.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
   {
    "title": "Tyson Fury vs Anthony Joshua - big fight predictions: Who will win all-British heavyweight megafight in Cardiff?",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUDVrVTdTZDkxdWRNRlNZZXN4UXlvUXZCNndEYzBUZ05LTl9SUUhnV3ZrTlNuY1JsQmZZcTZyQXR0aGlXa2IzN2ZTbkFjTTBFRnJsOGVMN2k2dm5OOGZrdWNEakIwY0FJRlpzUmlKZlV4M1AzNVRURUl0RGVKYm1QMXBlRHVTYjd1SXY3NlQ5VVQ1aWgyRlZOQjYwMUZWcHZQSjV5cF9ybXotWUVySS01Z0tQR3Q3RGtkNzZpSnJZcFhGMUtxSlE5aVN5UVhPLUh3eldnSDBJQWV4UUZ4Q0JhcVM2ekZobzRHc3ow?oc=5",
@@ -118,6 +136,15 @@
    "date": "2026-12-09T00:27:21.000Z",
    "topics": [
     "cattle"
+   ]
+  },
+  {
+   "title": "AI Data Centers, Hemp, And Beef Prices: What Texas's Next Ag Commissioner Plans To Tackle First",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWjlfWXc5WmZTcTRSbHZxSDNsaXFOeUJYRFZSMTRBUzcwYmI5VE1abm9pajBmeDdLMHJOZ2ZRb182WUN1NURXdTdTWlpRUjBmbUw0NGREVzJmUHVGc3BieGVYTXM?oc=5",
+   "source": "KFYO",
+   "date": "2026-12-09T00:02:41.000Z",
+   "topics": [
+    "beef"
    ]
   },
   {
@@ -208,6 +235,15 @@
    "date": "2026-12-08T21:12:24.000Z",
    "topics": [
     "grocery"
+   ]
+  },
+  {
+   "title": "'Basically, a train hit me in the face': Meet Tyson Fury and Anthony Joshua's first opponents, for whom defeat came with a little piece of history",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPT2VtbzltUHFSNHQ3ZzJJcHV3b3YtNGZDTUF6ZzlZUExRWTNURFBPM3JDVF9WNE05NjJoZUQ2a0V6bHJXZjc3LXhsSzhaSE15eEhNUkVJLXEyeHBTZU1MeHBMdlI2ZWxHcU9Bd2k2REMwV1ZXMlVzQW1EX1o0V1AzZkUyeEs0Y01JQWowQUZVRDY1eDRxZ3hDdDE1bkxhczJndU85MnJ6bmo5ZVFKaW5lS0lPUlFrakEwdGxiM2lBaFV4enRIWk9OX3RzYzhDYnZ5ejluXzZHaEMtaXdtUnZqRFBQdXc2TWM5X1A4d3hjX1pzeER1R3ExbVRPdWg3T0MzWkNoSXhEUzR3eDlVOG5kSEJPeVpldUVvN3NBYW51QkQ?oc=5",
+   "source": "Yahoo Sports",
+   "date": "2026-12-08T20:59:00.000Z",
+   "topics": [
+    "protein"
    ]
   },
   {
@@ -341,6 +377,15 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzNiWEJWQjEwaDdmaWhmeVVSV1lPZ0c0NW5NdGpSemtZOWNaTzkxRk1DV0t3ODdjSWdNbHZ6XzQ1bVZiamozVzBGWTFVLVBUODcyRHBhY2VhSk9td2FRSXp4aDNVOXVCb0kxaUNmQ2dCcS1PQ2tDZzZJRFk3bkVVUGVIb1kwTGNXOEtndWhMVGVaRlhjSjM2ZkM4eUlKNFNtRlE?oc=5",
    "source": "Yahoo",
    "date": "2026-12-08T17:21:11.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "Deli Meat (2026)",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORFAxTVB3RkdidUNGTFpIT2hOaWdsbG1nMWt4SXB0UzU2MlJfYWZsWVlQSnRVRFlWTGFRQzA5M1pZWFZ2ZmNXamxfSm41bXpBOVRkTDZKNFg0OUtXbmNzLVNOLXRsclFYckpzXzZLQW15bXRKVHlVa2NJLWNERFgwQWM0eUVHUWpaMEE?oc=5",
+   "source": "IMDb",
+   "date": "2026-12-08T17:18:41.000Z",
    "topics": [
     "deli"
    ]
@@ -993,6 +1038,15 @@
    "date": "2026-12-07T14:00:38.000Z",
    "topics": [
     "beef"
+   ]
+  },
+  {
+   "title": "Christmas chocolate prices surge up to 139% after cocoa hits record near $11,000",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObnZybWQyU1RzMUJxNWd5eXhUOFFsam9rVldSWUs5R3A3QXBNMW1neDdjLVo5OGJZNk9mX0VVaDlpY0ItRng3US1Pa3lKSFloUTd2ODVBb1pmX3lsNjBvQWRrbXh5c0d1SHZvTXQ5Rlhvc3ROOXg0MnVCQjV5aW9SSldXUWg5UFVjY0FfNUlkQnpmekZ1ZWlrc2VGeHZfbnIxNGZ4anBhX2NwX0gyeXRrMURGX1RfOE0?oc=5",
+   "source": "JournalArta",
+   "date": "2026-12-07T13:08:14.000Z",
+   "topics": [
+    "cocoa"
    ]
   },
   {
@@ -1783,61 +1837,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMm5BMWVYTGFIanFONHZjekZfTS02U2xQcGJPeDhtQVpWNXVYN3BoVXlzY3NwOUpDRHlrNWZoMTlYNXJwVWdfTzQ3ckI1R2E3MXFhNVpPaUVxUHhTU2xQNWJDc01kMURRT2tuTEdZcUlEUV9ULTdBN01tcENrc0JEaWlkc2s0Unc1NVdCVzllakFUc3p1Slc0?oc=5",
    "source": "Capital Press",
    "date": "2026-12-04T22:32:07.000Z",
-   "topics": [
-    "beef",
-    "usda"
-   ]
-  },
-  {
-   "title": "Cattle futures drop sharply this week | Weekly Livestock Market Update",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2d1bUN3ZXpoNmlnWDVnRFRrMEstMzlfcXYzSXRrYzg0VGN6cG1TMkYyeXBaMmxyWWs5c3ZSR2JHT1VtOURVS2ZsQlRhNWJnd3VPdk5ERzRsSTdrYU1NOEktRGpBWUlaMGZTal9kbUZuUUNYenV5UGZVUzR5b2FkS2hLN241NklTLXNYVEVHYjZ1OHROYWpIOG5wSVpvX2pVc3VoRFN3?oc=5",
-   "source": "Brownfield Ag News",
-   "date": "2026-12-04T22:23:25.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Tyson Foods Inc. Cl A stock outperforms competitors on strong trading day",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWHlhTFBBYTJieTMxMTBnUkNvOEhuT0I5UlRENXA5cmd0Q2tPQkxaUi1mblRQY2FPSDZaMG10TUlLWUx5RGhPTXJxYU5OejVDOFFGUG1KeUh0YVhqTkxTM3BPSE5JRUZJeVhIWU1IaThTWnpNcWhjaFZkUV9PTzN1M2hmUmM1WnZSdzJGVUUwUDhyZXZhUEJKbXNvZ25pSV9wOU9ONFdhdjFMR3RXNk1iNEw1RkZjSS1pZXFrZnpzUWdUVFRXVVlkMk1XVWU?oc=5",
-   "source": "MarketWatch",
-   "date": "2026-12-04T22:07:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "What's driving grocery prices? Competition Bureau identifies concerns across Canada's food supply chain",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWUNURmNETFp4eENBVUtOY0hoMll2cjhxazVVRXU1TnA2VzJjZkFmZUZXV2luTlhCeXFfeVE0VDc2QVlYNDBSb1pIYzFTRTRkMDJVSkQ5M1ZiRGI0RUVFRXIxcERRdjY1TkpZMV9wQ01iVjhNSVB6QzBhOUc0djFFMlVLQmtMNVROSy1DUTdySDJUWmhkZUZmNkkzX21JMkkxSHdTZE1KWS1XQmk5eDROYmJvd2lCc0VCa0lPWGhmcTNCcldnZktOZlZlVzNDdWtXVlUxTXNR?oc=5",
-   "source": "WestCentralOnline",
-   "date": "2026-12-04T22:05:39.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Cattle futures finish the week lower",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uS3Q3VnNMWDZ2em1LSEx4cUlCTWhreWtoVW95TjhTSzI5MUx2cVNhaXRTdWoxa04yZVBMbmlYakhNelVFQ2FteldXYjNJbGV2MS1uVzZ1ZEdiNjlXSGlVMmU0TTJsVzltZ295cnB6SmR2X2lEOTdMQ0hmWXZuQQ?oc=5",
-   "source": "Brownfield Ag News",
-   "date": "2026-12-04T22:03:14.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Jaylon Tyson's regression makes him expendable for the Cavaliers",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUdPbUVmdjNTQWY2YTlidXpJMXRGUzYyVEV3a2ZjNGxyU1VReElsSzVNYlc3SlpvM1NpRUQ4RUsxek1FZXJrOXlsY1lyclpsemhpQ0pMNGZjVVkydmU0Y3pvX3BRMTA3b1d0VldfWXNhUkJZMk1jWXNYX0g5OWdmRExBUVBIMXpObEE?oc=5",
-   "source": "King James Gospel",
-   "date": "2026-12-04T21:41:14.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "USDA Boxed Beef Cutout Values for December 4, 2026 - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbVlQeTlBLUxIXzV0Vm5xckxOWFljTkFKMEx6a1poRFdQaF9yU3lweW5acFI3UlVjTDV2aWRSNllVS0p1RkREMWpycTUxUlNRcGJ0SzI0YUxIZDM5X1ROUTRhVGxoalppbm96RXlrTWlUMWREMEdaczFGZlY4cXpJbXM5VU4xVm01N2pxWFFIMUFLSzllbjRDbFJyMEhCdw?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-04T21:41:09.000Z",
    "topics": [
     "beef",
     "usda"
