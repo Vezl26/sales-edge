@@ -1,17 +1,17 @@
 {
  "seed": true,
  "usda": {
-  "updatedAt": "2026-12-10T14:34:47.740Z",
+  "updatedAt": "2026-12-11T07:39:46.586Z",
   "sources": {
    "boxedBeef": {
     "ok": true,
-    "reportDate": "2026-12-09",
-    "cuts": 77,
+    "reportDate": "2026-12-10",
+    "cuts": 71,
     "via": "USDA AMS LM_XB403 (PDF)"
    },
    "slaughter": {
     "ok": true,
-    "reportDate": "2026-12-09"
+    "reportDate": "2026-12-10"
    },
    "fedCattle": {
     "ok": false,
@@ -25,8 +25,8 @@
   }
  },
  "news": {
-  "updatedAt": "2026-12-10T14:35:00.701Z",
-  "added": 67,
+  "updatedAt": "2026-12-11T07:39:59.192Z",
+  "added": 80,
   "total": 200,
   "errors": {}
  }
