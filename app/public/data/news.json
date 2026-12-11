@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T07:39:59.191Z",
+ "updatedAt": "2026-12-11T10:35:58.412Z",
  "topics": [
   {
    "id": "beef",
@@ -39,6 +39,69 @@
   }
  ],
  "items": [
+  {
+   "title": "USDA Announces Review of Meatpackers",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51R0YxblZHZm5aYmwxRVFCaVBINktycEcwWmQya1BaWnBZRGJQbjFaWnVyQ1lNVC1aT3JJWXBvSGpGUTVaSjV0U1N0bmRjTTFsX1dsbWxERFRZSnBLMjdoYzUxaF9HQTNDSUktMW95SDd5NEROcHFoS05EUko?oc=5",
+   "source": "Southeast AgNET",
+   "date": "2026-12-11T10:15:37.000Z",
+   "topics": [
+    "usda"
+   ]
+  },
+  {
+   "title": "Live Florida news updates: Grocery prices expected to rise in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWJ3MVhJanN5THlONzhWRjRDZ1Z2aUdscnh2THR5RUV5ZG1HSkI4M2x2aUNyRkF4dnBQZlNOaWVUcUUxeXdTMHlveUVFSzRLQlE2cEdUanBwbkRQUnZBdFo2MTI2VFc4ZmhMMGt5cEM3UlprbzVyRW8zcmlEdnJEMHVkZ3ZLbVhmSzU0M2hEYXo?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-11T10:01:03.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Co-Owner of Hippo Supermarket Chain Vasil Varfalameyeu Arrested Again — Nasha Niva",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbk1mZFRmNFJzRjFZRFJsUmcyQmsyUzM0MGpsNkRiRWJtbHhIYUtsTXdWcXNyUUJIaFJZQmkybXZ1SU1sMkplenFhM0M1WGx0ZHoxOVAzTjE2SkhjaEdablBoMmU2ZVlaa0h0NkNCNTFkb1BIVGc0R3JQc2dMVHQ0bUNUZExXczUzZEN4SlpXZ1NxaWpPNGVDaXpKNFdpcGc0RE1RQkF1Z9IBrAFBVV95cUxNR3owNWhRVzMxX3cwVEJ3UjRCa1ZKWVk5U2JZdVNaZS0tMnJWR2QzOVZTNUR0NVJmRkl1MmJCb3VHdDFNTktMa2E2V09NMVktX1VpSktZVGp3NEpwcF9HY21wTWc3cnlrQWpPNV9yYWJOVUFNLXg1eGJCb2xuNlFSbWVfTS1YcmVrcmJUSFlNaFlid3lGd3VYTEhfMGxGQWZzc3k4UjdVZVFPclBG?oc=5",
+   "source": "REFORM.news",
+   "date": "2026-12-11T09:56:45.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Tyson Fury vs. Anthony Joshua: The Wait Is Finally Over",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOGdPUTZTTjRfa3hCRmpzMVJMY0RIdUpGeVJlbDlVcHZSYUJvelZrMVpGLXBEVUlvRVlmZW5Eak5vSkYzaVRBNkVJWHNwSzVQZTcxVmkxUmVDcHBSOE55RzRheVA0Y0Vsd0FaZXdXamxsejhJQWVEVHJPX2dJT2g3UU1Md19xNE0?oc=5",
+   "source": "Netflix",
+   "date": "2026-12-11T09:01:14.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "What time is Tyson Fury vs. Anthony Joshua? Ringwalk times for each fight in Cardiff",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOHVFY2FvNFlDRzY3STVhVmNMSDlLLTdFNldldXdLaGJQSEV5WnNSVFlPRDFpUnEzVXE5WnZkLUpWU0VmRnZqSk9qdTBtUEluZnhLSHI1aG9RalFQV3dGMXM1U2hGa2RHSkd1X3MzcWZfX3lVYVkwRU5yZzNoV3k3Z19ydWJVaHZRNTcwWVhqbmFOTGlqbU14LW5lSl9QRDNWS0tOSnV6amF2amp4THhxZ1ZrN3Brdw?oc=5",
+   "source": "DAZN",
+   "date": "2026-12-11T09:00:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Areas-MyChef partners with Krillmat to transform orange peel waste into foodservice cutlery",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSlMyUkV2ZlNVQjhFVzh5QUl6OW8zMjRaT0c4ak4yamhLTm5mSEVMUGxlcUtuUEMweU16UzZoMTZreGNtQUZHckpzaEdIX084cFJ1RVFadUtFdUtveDZZUWlZc0czV0haS0F4TnF1czdSSmF2Z0IwTEpXeUJUQmcxcXYxUzVYWVBUZnNpYTBDN2diT0duVkFNVHNlb0Z3OWwySFRjUWNnV2dVTE85SmVyN1NYZGxNM1NSNkVucUJ1YmE?oc=5",
+   "source": "Moodie Davitt Report",
+   "date": "2026-12-11T08:11:55.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "Tyson Fury vs Anthony Joshua: Live blog, round-by-round and results",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdFNqZ3phcEktNTQ4UGNlSWNTZjBsZEJYdFJUbUJsRmdPTkdxMHJsZ09pREJmMkxwd0Q3YXdqUGt2My04c0xOSFhhelpzSmtGd1JxSEhvUlh6WC1vMW9uN0N3c1BUTnQ3bHhTdVVEZmJPNTVKQjJ2SHJETHd4X0haMTdncGVsYkNHUDZjaA?oc=5",
+   "source": "Yahoo Sports",
+   "date": "2026-12-11T06:30:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
   {
    "title": "Tyson Fury vs. Anthony Joshua live round-by-round updates",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjNKeGVqRl9qaWRjX3g0N0VtdkpLUWItUTVDNnYyRGptMkxudHZLX081OHJaVUpvNGx3MVRmczRmV3ctRFcxYWJ3Zm42QnkwZzN0TVFRa3p1WHJFRlVOTldGR3lEaDAyNzdFNFZMZ09ET2F3aGhaT0lOYkowYkp6dG93RmIySFZuRFIweTZZSVZaS1luZ1l0aW83VjEyX00?oc=5",
@@ -1298,6 +1361,15 @@
    ]
   },
   {
+   "title": "WWE's Jade Cargill Looks Back On Her Start In Pro Wrestling",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeHVaZmNpT1dVYnRQVXNNMnBzMXluV00wSVBBMjRDNllfSmZWazU4aFlCUzBOQkJJcUdqaXFtMHZITmE5bDZ1dW5rbzd5TjFoYTAwdVYtYWdDbXNoZ0tWMjRkNV9ZY0d1cDRub1lxMXdTbkFZM2kwd0puMGhDbGNZZzAzUUw0aGc3bE5ndl9CTW8?oc=5",
+   "source": "Yahoo Sports",
+   "date": "2026-12-09T02:00:00.000Z",
+   "topics": [
+    "cargill"
+   ]
+  },
+  {
    "title": "What's Driving Korea's Foodservice Market Now",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LOTQ5QXZwa0tCX3ZBVjA2cDJObVVZZFp2LXFadk1iaVZtRXhtaDJ1bkZVclVwbFl6eUY5TmdTcldjYm50VldQMG1IcFBvY3ZoTnN6bDd4UFBQbnY4Y3ZkNFMxX08yZ0M1SFFfTE1YMEhDckxvS0NaaFJqQlZZSkk?oc=5",
    "source": "Circana",
@@ -1791,78 +1863,6 @@
    "date": "2026-12-08T13:16:06.000Z",
    "topics": [
     "cattle"
-   ]
-  },
-  {
-   "title": "EU beef prices decline by 10.3% y/y but remain historically high",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0x3OFk2VUJHSVBLYVoyZ2JheERsYjhzb3FMUHBGZmVMaWVXcW9HNFlQVEhqNXpTT3ZMRkMyT0FyaXIwTC1SaVJyTGZXWFVmOGxfd2VXV3NSeG9KQ2pQYjV4OW8yTlJCUk5udmRGUG5XNHlaRnlvc180YlNzY0F0aEMxaENrcjhSdnlnRTJwYUpxLTUxSERMR1pIZWFXdE93?oc=5",
-   "source": "УкрАгроКонсалт",
-   "date": "2026-12-08T13:12:38.000Z",
-   "topics": [
-    "beef"
-   ]
-  },
-  {
-   "title": "Boar's Head Introduces Limited-Time Queso Dip",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOXlVZUVvVmk4eDI5YUFBNmVleHNsbHZhVnlSWW5SVkRJQWFWUGZ0YUNRRXUyT0xtZW5EUms2eTRaSDM5RS1fWjJ1RWQwQlpTcWJ3cXNfWEVVb0FmX3lDY1RQVnliX0tzaHNqNkNySWlDa2RFQ2Q2cTkyNTNTTHpUNW54bTBXMDJnMmdXeU45dk1HeUVR?oc=5",
-   "source": "Prepared Foods",
-   "date": "2026-12-08T13:00:00.000Z",
-   "topics": [
-    "deli"
-   ]
-  },
-  {
-   "title": "Tyson Fury vs. Anthony Joshua: Date, Time and How to Watch",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQy01Mmg0S2UzTjI5d3AtUENZTUZ1M3g2eDhRRVhKMmNKSU5BSjhveWc2LUhWeDk5QjNxa3NpYlh1VUhlZUg0MWJMcFEwdEJJV0pSdlZTVWdZUEIzVDEyOXhpTUpaTHQ4eUJPNzcwMmFNLTR5YUxkQkg1a18wRzlFYXF1OHFHOWtyU0F4Uw?oc=5",
-   "source": "Yahoo Sports",
-   "date": "2026-12-08T12:35:59.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Daniel Dubois favours Tyson Fury over Anthony Joshua ahead of 'generational fight': Your daily combat sports news roundup",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQelN2WkdON0ROd0FFWFFCa1FqeEl6R0VLMDc0OGdCT0lOT2YyWHdxdVE5OHA1SG5wei1LbmpPaGdTT3JEY1VUNlVDMjhhY254dEZDcnQ4UHBOb25LSl9pc2RnTm5BZVVXUktZM0dzb0p3WTRvWWoxSWYtcDF1d3I2UVlicF9Ca1Z0Y2UtUmZyS0NlajNvNXhYd0QtYURYUlBYRXZCRnMyN3pNWHp2T0ZXUVA4dXNLVXh2RDItV1ZIUHNKZENVOUlCQkJvYlJYbXM2cVQyMm9fc1JleU5qTWF5UmJudUJHdzA?oc=5",
-   "source": "DAZN",
-   "date": "2026-12-08T12:23:56.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Christopher MacMillan Net Worth: $1.1 billion (December 2026)",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02MDVqM2d2QXNuU1ZNcUhzMzJPR2h1V2dzMHhhN0xwN2hyLWJZYkhMV1UzLURYTHBRWFE5OFdwRDdQdFczUFgzQzc3NTBPZEJjM1ZISlBaU0V6cUg4X00yR29CbWRyck1RN1Zj?oc=5",
-   "source": "CEOWORLD magazine",
-   "date": "2026-12-08T11:55:00.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Neal: With Cade Tyson back, Gophers are primed to end NCAA tournament drought",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbmJUUklUMEM3LVBYMnRZZ0pXOVZVbUdxVVpmVGdBd0Z5alh1WkFQWWdTcDhRVk1yTjFSRWgyLWZueXRSaDRWYS1RWDNBSmM0QVNCVlg5QkpDUFBCWDU1c0lHUHVrVmQ0TmNMakpIZ05BeGhmb1d2OHpSRVQ5MDlFb3NWMnhTSlZLbWxqYlJTM2E2ZGJxdVpXVWhadkk5WHl3bWRwY25vRXhfblU2QnZuekUyQ1F5NGgyQjE2c240Tko4Z3VZc214cC1VT2Zrai03SGRKbg?oc=5",
-   "source": "Star Tribune",
-   "date": "2026-12-08T11:45:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Tyson Fury tells AP: Beating rival Anthony Joshua will be 'my Kilimanjaro'",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORnliYlhOZ1N6NTZiLTNOZUV0N1BTQ3hCU0JsSmhtbGJOOE9neDZQYWROMUQ1T1REd2NJTUNaUC1CMktIMWpyR3lmNEZpczVyQnY5NHR0Vld5N2hCYUFYdU1GUmxlVVFZSF9ZUXQ4VzBBTXoxX0VFU1B1ZkxjeFMzTjBSY0h4OXVZZkp4OVltNGg5V3JEN1g5Z3p4NlBiQ3JhdWdpMmQ1SXhfSDlGMFFLVVVCZHN4UDYtdHNpOUZIaUR4a052UGdMZkJnRXgxSnhISlBrMVBmUHJlMmpRNmZZWjNOUUFUYlJocXNYNWFYZVN0cmp5amo2elpwSXVEN2M?oc=5",
-   "source": "Oskaloosa Herald",
-   "date": "2026-12-08T11:21:37.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "The meat industry just lost a big fight over one of its cruelest practices",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenNpNzBjZGZPcUN1eUNHRkJoUEhxZUFYbHJZb0F2Tzhxb2IxT253UDB5alZOMWRUSWRlZ2prX0pSRmFxSXRMb1E1LU13QTNrcWQ3bUZrN3dQU3k3Y2Y0Nnc2enVUWnEtYWlqQ2htNXQxNDZDa3M4aEhySF9Ua0kzMXFUM05IWTFpUEE?oc=5",
-   "source": "Vox",
-   "date": "2026-12-08T11:00:00.000Z",
-   "topics": [
-    "protein"
    ]
   }
  ]
