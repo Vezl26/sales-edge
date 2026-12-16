@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T08:41:16.060Z",
+ "updatedAt": "2026-12-16T09:19:27.063Z",
  "topics": [
   {
    "id": "beef",
@@ -41,6 +41,15 @@
  "items": [
   {
    "title": "Russian drone strike damages Zaporizhzhia supermarket",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN21XRHljT2xKOHhCMVNXdmZZcXY0ZV82X25pRFRwSXRvNE9aMFZ3NV9MdVFxLVFRVzgxRExNNzVWR0h1ZVRBZDloUjYxOEw1ZXpycHBGY3cxN2tXbG5JNXZtZVl3Yl9EV085clF0RWYzallucTBOZnNsR3A5UTNEbWdjUQ?oc=5",
+   "source": "UkrMedia News",
+   "date": "2026-12-16T07:02:52.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Morning drone strike damages supermarket in Zaporizhzhia, leaving several wounded",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN21XRHljT2xKOHhCMVNXdmZZcXY0ZV82X25pRFRwSXRvNE9aMFZ3NV9MdVFxLVFRVzgxRExNNzVWR0h1ZVRBZDloUjYxOEw1ZXpycHBGY3cxN2tXbG5JNXZtZVl3Yl9EV085clF0RWYzallucTBOZnNsR3A5UTNEbWdjUQ?oc=5",
    "source": "UkrMedia News",
    "date": "2026-12-16T07:02:52.000Z",
@@ -94,6 +103,15 @@
    ]
   },
   {
+   "title": "Cattle futures higher heading into holiday break",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUUZhOU00ZFFieWExOHNyNUxucDBsMi1CMXZneVF1WWs3RWhROWZvYXNDcjYwbTgybDRQbFliVHJjUHNpZUY0UGp6bGItaHhXekJMM0Z0VWx4SERzanY2Z2QzZmt2SnlPMXVqSWthcVZ6YllXYmdKLWlQSGRqX1ZKRkdKZGpENXJmbHhJ?oc=5",
+   "source": "Brownfield Ag News",
+   "date": "2026-12-16T04:31:00.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
    "title": "Cattle futures pressured by drop in wholesale prices",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMllBVEZuenI3ZEt6TTB5bUR1OWdRdm5PWDV6ZGZKZEpDNHFDVW9iYnljTGhGS2xoX0Vfb0FFMTNDMDJHYThyd1poWi02akFESVgtYmtkWURjV25pWTB0b1g2MUpfaEhDZEZ6ZG1WTkdxbjJTT3U5WmdEM0ZYZTgzbVFQLUprdmw5b3UzLTBwWF8?oc=5",
    "source": "Brownfield Ag News",
@@ -109,6 +127,15 @@
    "date": "2026-12-16T03:16:36.000Z",
    "topics": [
     "grocery"
+   ]
+  },
+  {
+   "title": "Cattle futures closed sharply higher on cash and wholesale support",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1FYRHZLRzduX0thNURVTFQyUzVnbmE3dWtjd2RRN0hLV1dxT1MzajMtSEtUVWVtdXVvNHA2MzhxZmw5bDBBdUFtT2VSaXoxWWRoX1c5a2JYajRvQXZIM00wX1VYWWJwaUJSaXZKZWZuTmJWYmc4OUNJdVhqRkw2NG9jZUc2czJVMmFGZ3hpUGZORmVJWS1JUm9R?oc=5",
+   "source": "Brownfield Ag News",
+   "date": "2026-12-16T03:12:38.000Z",
+   "topics": [
+    "cattle"
    ]
   },
   {
@@ -130,10 +157,28 @@
    ]
   },
   {
+   "title": "Cattle futures higher ahead of cash business",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZHgtdWhreVVYdHJWX2diSF83by1JcDBFU1RhZ19aQWhQY05RLXdDbE5GX19ySUh6S0kyeTJZZEJfcTZUZWdabnRkem1yMkxsWll6a2w3SUdyZHhfQm1uVXdELTlrS0JzcmRUNjhaTmU1LUxnMFhJNE5yMkJHUVVXLXNOblhWUkhW?oc=5",
+   "source": "Brownfield Ag News",
+   "date": "2026-12-16T01:53:40.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
    "title": "Cattle futures pressured by cash business",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DOFh0R2tsQnJRMjBDRi1mTVFiZ1BYZ1BGWDF1eDlyZmk5TGxBLTVQSzVpYWdOUnoxRERORHJ6NXRFNzhBc3JEWnF2Tkc0bmk1anRzSGM2SWQ2bUpDT3JJejUzemt0RGNGR3Jobko5RDAtTkZkVFpHcmY1NUZ5Zw?oc=5",
    "source": "Brownfield Ag News",
    "date": "2026-12-16T01:49:03.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "Cattle futures limit down to start the week",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQzVvUUtWZlMyMmVfODQ5eVY0VnFUVWxfVm0wTXMwZGxrcW9rdTN3Zmtpa3ZPOGlCblRDUWxFU05nZFJiWkliTmpCMDNGRzZPM1gxZHdnT2doV0FuV0F5S0I1NVB5OS1FZWRjeE5JVUFneUZSY2ZmVDJwMHNtRlNzcVBSMGM?oc=5",
+   "source": "Brownfield Ag News",
+   "date": "2026-12-16T01:49:01.000Z",
    "topics": [
     "cattle"
    ]
@@ -175,6 +220,15 @@
    ]
   },
   {
+   "title": "Cattle futures lower again ahead of On Feed numbers",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2hsSkE3RXVIVG1FOWRjWkU4cG5qWk5PeUc2YnZjTWRibVdYMk9zUW1GYnlna05QM1MzMnBFU1RHRUhZR2JQdW1mTEU1ZEJKOUlTSmVXOVFLZlI1SlBsQnpfV3liZW9tZWpPb2c4SC03ZVdMV2N1ZlNHbDAyWTJ4ZUlpSFJPVWJVLV9nVVJRNEh2QQ?oc=5",
+   "source": "Brownfield Ag News",
+   "date": "2026-12-15T23:37:40.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
    "title": "The latest on a supermarket working to open in South Peoria – CIProud.com",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRlA3eHJxV0wzaXlrbWcyYWQ4aUZ6aTBZX0p3TFI4WjBSR0VzY2czakZ1RllYcUJFU2xIaDdKZUNIOHpkSnNNR0J4X1N1REwwM19sTjIya3JEY2U2ZDRfYks2NHBHczlzcTZmTFVnbEtpaVpBNWJseFZjRUlxcER4QUYzVzJEbUpjWUh1LXVDQ2dJc2N3a0FKdElDMUU2dUtVOHVBV1RWMDd2akZNNnBRSi1R?oc=5",
    "source": "CIProud.com",
@@ -202,12 +256,30 @@
    ]
   },
   {
+   "title": "Tyson Williams is enticing for the Sooners as a local product but not needed",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTV9lQVlCS290Q0FKbFBVQlQweVkzclBmeHVORDV4YWZmWWFRVFJydF9ua0M5WVlickp6d2VQX2NjWnB1VWNTZmh3S0pnMWJkTldoQXd0QVlHUTQzSENaZ2F1UlV0VUtqY0d4alJXOFRmcUFtUnE4cm15amNYTGtObzZCMGNteVpVSG9KVW9DUHotV093aXhhOElwRQ?oc=5",
+   "source": "Stormin in Norman",
+   "date": "2026-12-15T22:00:58.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
    "title": "How Higher Grocery Prices Sent Albertson’s Stock to Fresh Lows",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONy0zeWc0R3hjMy14cmRYQ3pHUFhaWGRPd0NjSWxDMDJ5NjVLeThpYUt1Q2I5QW8wLXFKOHIzNUFaeElpX0UtYi1aX25xTDJzUkpTZ29XcWEyZE83UU9QTFduVWdjaUptaEo3UG9JY2owLUxtNldXRGV0QUc4Q2lmUlpVTG16TjVC?oc=5",
    "source": "Barron's",
    "date": "2026-12-15T21:47:00.000Z",
    "topics": [
     "grocery"
+   ]
+  },
+  {
+   "title": "Top Products 2026: Rising cocoa prices melt chocolate sales",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNci1CVk1iWWU4N3pPNmk5ZmktVHp5MDJGZ2hYUFRlaTJQMGhhUmprbFBlZkRGRG5tUTlQSHIyMWdlT3N0MDk4NDVxN01BUU52Q1JpcE1tUTZRcjZEM3o2YkhOaEJmb2pNaHgyLXBsQ1NzVWNPdGJ1b1JqNXl4X19NbGFEY1Nhd0ZqXzFKQkRJdkg1VklPSVdFZjdBVGpnSjlYRE1n?oc=5",
+   "source": "The Grocer",
+   "date": "2026-12-15T21:11:36.000Z",
+   "topics": [
+    "cocoa"
    ]
   },
   {
@@ -235,6 +307,15 @@
    "date": "2026-12-15T19:34:58.000Z",
    "topics": [
     "cocoa"
+   ]
+  },
+  {
+   "title": "When Pop Art Went Shopping: The American Supermarket (1964–1966)",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmplQUNNYjRzeFVkVE1tUThuR0R1Z3Z5ZDNyMk5yQVVrcTRQUWIxdUM4czRaWS0xUGgyRHpNTFY5NXNvUnFZdUhLLTh3MkpLU1htRkNKeHhfX0lxUzN1eVN4d3lQQWhMV2Q1bzcwc1MybTh4UDdyVnJ5YVdhQ3FJWl9Pck1hTTU2Rk5oUEZqSGs2RlF3TnVkRUM2bXdxb3JreFV5N2hR?oc=5",
+   "source": "Artsy",
+   "date": "2026-12-15T19:27:24.000Z",
+   "topics": [
+    "grocery"
    ]
   },
   {
@@ -1759,87 +1840,6 @@
    "date": "2026-12-12T01:52:45.000Z",
    "topics": [
     "protein"
-   ]
-  },
-  {
-   "title": "The USDA starts a probe into Northern Colorado meatpacker JBS",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0lQUjVBMDZOOS1qQTE3VFNlRERtZG9vOTBvZHQtanpqWUEwNHJXVkRRTFRUOXZKQWhSbXdtNjk4eWswdnRiQ01UekJyY1hFbWRUV25nRGUtVDVPbkM4aE5iWUVLRm1nbVl2OG8tR3NxZmlzWV9zLUhKLVMxWXhCMTJ5TEFUSkQzMzBWdDhYeTFCRnBCRDhRVURYc24xaDlBZXhR?oc=5",
-   "source": "Denver7",
-   "date": "2026-12-12T01:48:02.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Who won Tyson Fury vs. Anthony Joshua? Updated results for full 2026 boxing fight on Netflix",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzZqby1ldW5jTndFdUtpcHhiWEVocUlDU0NiYWNlQUE3dDVLM2lNN2FqbTRMdUVnNk40a1huZS1MYnFDbFExZURMaUx2WjV6elhlQkxZVk1xQkIzeG9mdjQ3bHZMb2FWZWdyWHF3amcyUExqUTJsSDJ0UFJ4MXhhZGhtMmtKTjJH?oc=5",
-   "source": "Yahoo Sports",
-   "date": "2026-12-12T01:30:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "What Is Necessary for Grocery Prices to Drop Soon",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVpzWmZ4em01OHluSmQyX1dkNmJRWV9CTy1uQTBiVGtWU0plWE8zcFZTSTNnTVlkT3dHdk96YmtQUXo5OFlUVHZ3Z0dYTzRBR2lNcmljeHdiRE5XT2FMRmFYcmMyYnNjSnd4V18wN3RsYzRmOWg2REpvYmI0Q2lEaGlSNm9nbDEtVVE2a2dscEUyRW5vay1Gag?oc=5",
-   "source": "MoneyLion",
-   "date": "2026-12-12T01:12:18.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Tyson Fury vs. Anthony Joshua fight predictions, odds and expert picks for epic showdown in Wales",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQVhYMXlIdXNvREdTamFIbUNTOUtvdWs3OV96RjFGeE1ROEZHaGtyMTZyMnZadjNYbFNpVHRraUo5dC1WRmRwOTM4MlBVVHU4a1AwbDYzNnFNclhDdWFCdmhZVkp0d0dkRkNQVWlUSG42dGI1VFIxb2NKcTd3cVdLcXNOa1I2c3NLVWhVcVdoWURiYXo5RVdUR3F4M0hMS2tlSmhxNFdYSW5nMUh5SUhQUVN0Zw?oc=5",
-   "source": "CBS Sports",
-   "date": "2026-12-12T01:00:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Cattle futures reverse lower while Lean Hog futures extend gains.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSk95MUMzSDR2WmQtbDRIMTlaak1QWWlSUjY1R0R3UjdLZkRyNHRyNnhsNFVLWDE2QmE4RldoRVlCWmJQU2FYazB5Z3dLX2xaZVQtVmhMVUZWdUYxOWZsNUU4OS1kUVNvc1NWb0pYMFo1aFF2ZnFKWFl3V09UQWlBVjJVRVlBT3ZIdkJORU5wS2tzbzB3R1pNWE1zOTFDeVdEcGwyLVJ5aTY5SEppZURPODRZWVoyTDM5THhrYWhnWXZwZk1BbUcxX0JraDk5RWc4M1NRcXI1RVlDUDRuOWJKdUtqNGtESmlr?oc=5",
-   "source": "CME Group",
-   "date": "2026-12-12T00:31:34.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Where to watch Tyson Fury vs. Anthony Joshua, ring walk times and more key info for tonight's fight card",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYmY3TVllT3VZRGZ2MjNSd2hvUWxSQmNwV2FYYnhSd2x4MFBDSmpMNjUydEdsS2tfeURUQUg3MG1MY2plMVBBMHZlWWhMT3ptdXpwMGMtNmxwQVJBQVVHMmtJQ1RTVjM1TU5RTF9Ockp0X1pvWnBQakJFM1VpRkFNN3YyaVFfaGhTRk9HX3YtaUFXMGNtUzlSUVRuLXpLRTJJSldGZFNYUnFXQnJqMkZKSm8tSnJBa3VLekVqcmI1UHB2V0xYa3c?oc=5",
-   "source": "CBS Sports",
-   "date": "2026-12-12T00:30:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Tyson Fury vs. Anthony Joshua odds, prediction, time: Boxing picks for Dec. 11 fight card via top expert",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZVF1ODVsWTluVDZUQ2ZTT0lQMGFpVy12TnlLVFBFY2FNdkdQMGJoMmdxVkFsVEpLYkM2U2VwZW5ibi1JSWR2YnlzUHlrTW92OEc0b3NxaDAxOFAzS3dmX1NlWUJkQzFjeEoxWE5NNVR2bzgzazIwajlKMnZsc2JiZ3RtQTVCY1RoT3Rfa3JqTm5OaWVUbXBGUzlnb0ZsaDhMVVVjMW1wbXRiVGFuU3ZETkQzVkJXc1Z0aExoeTg5ZU9lMy1UcC1hd1h1UHRMT0Jjb2dqWnNzcw?oc=5",
-   "source": "CBS Sports",
-   "date": "2026-12-12T00:29:28.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "How, where to bet on Tyson Fury vs. Anthony Joshua: Top betting apps, get almost $4,000 in sportsbook promos",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaFNFRlFrbm9KdWdXNnUyaVZfRC0zQVNXWnFLbkxjVWR0RFNZVERaN1FVVEotWHNuamIwWkdjaVkyRnd1QldDQmhLa2pscXRKTWF2RjZNSXJTdTNCWFo4SENyYUFOSjBCYUF1di1qMHRBa1hiMlNwQkFsYkFHdWgwc0ttZ1ZRRmZpc0dYaUxuYlhGUTk0VFlHdUtoVDNiWUxGSnVxd2RmLTdORWN0QnRXTlFwWVVPS3hTbzh0a2N3Ui1JZXpsRTNJY0oxR3J4MnN1SG9ZUA?oc=5",
-   "source": "CBS Sports",
-   "date": "2026-12-12T00:23:32.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "10 Items or Less: An all-white jury for an anti-Black hate crime?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzU3bVhSNHAxQ0UxMlhCT0NBcGRseV9JZTZUMDJZQWFGOHRrQmt3QmdIYldCMjllblZkNk1nNGJTMmw4bkxSV0tqbDlsLWxMWXdsXzlvbFYyTW9WQkc2bW80cGhkaXo4eDQ3VHRMSWZvWFlUd2l4ZWo4aWVpUzNwWVRNTGp0ZjZva05mT1hiTFQxaVUxUmFXUWVYTEt2NE5CR01JX3FZbmtSaVlsYWc?oc=5",
-   "source": "Supermarket News",
-   "date": "2026-12-12T00:20:09.000Z",
-   "topics": [
-    "grocery"
    ]
   }
  ]
