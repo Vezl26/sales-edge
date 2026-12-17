@@ -1,7 +1,7 @@
 {
  "seed": true,
  "usda": {
-  "updatedAt": "2026-12-17T10:02:17.597Z",
+  "updatedAt": "2026-12-17T17:57:21.403Z",
   "sources": {
    "boxedBeef": {
     "ok": true,
@@ -25,8 +25,8 @@
   }
  },
  "news": {
-  "updatedAt": "2026-12-17T10:02:29.914Z",
-  "added": 59,
+  "updatedAt": "2026-12-17T17:57:33.931Z",
+  "added": 76,
   "total": 200,
   "errors": {}
  }
