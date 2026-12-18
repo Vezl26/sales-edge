@@ -1,7 +1,7 @@
 {
  "seed": true,
  "usda": {
-  "updatedAt": "2026-12-18T12:58:29.971Z",
+  "updatedAt": "2026-12-18T19:49:49.794Z",
   "sources": {
    "boxedBeef": {
     "ok": true,
@@ -11,7 +11,7 @@
    },
    "slaughter": {
     "ok": true,
-    "reportDate": "2026-12-17"
+    "reportDate": "2026-12-18"
    },
    "fedCattle": {
     "ok": false,
@@ -19,14 +19,14 @@
    },
    "retail": {
     "ok": true,
-    "reportDate": "2026-12-07",
-    "items": 142
+    "reportDate": "2026-12-23",
+    "items": 147
    }
   }
  },
  "news": {
-  "updatedAt": "2026-12-18T12:58:42.227Z",
-  "added": 73,
+  "updatedAt": "2026-12-18T19:50:02.851Z",
+  "added": 89,
   "total": 200,
   "errors": {}
  }
