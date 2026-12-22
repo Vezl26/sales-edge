@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:27:38.907Z",
+ "updatedAt": "2026-12-22T19:27:55.386Z",
  "topics": [
   {
    "id": "beef",
@@ -40,12 +40,292 @@
  ],
  "items": [
   {
+   "title": "Adams Supermarket Dash: 106 Seconds To Fill A Cart With $500 In Groceries",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LOFNFUmUtSzVZMTZUUGhlX0VtTDY3dUxjZjhRVXFMRlhtZEhnNkRianRzSDFpeTNsaXVLN1VZNklzbS1zcnhKN3NvZG4zZDgtMzU2YnBMZXU?oc=5",
+   "source": "101.5 WPDH",
+   "date": "2026-12-22T19:24:40.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Cocoa Prices Climb on Dry Conditions in West Africa",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlBrd1l6SE43UDhVNUlyZDVhUVRuVUE0eDUxN1RHR2hWVTBqTVFGREZtN1ZzSmd5SU93RXE3U2tqdC1iUmtDRzZQdExYYng3aWIzckU0UkFyNFZ3SHRiWV8tQ19od094QWpNUUN5ZnZMdElXUUJzUndVMEdZcGhWdGRtTQ?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-22T18:40:00.000Z",
+   "topics": [
+    "cocoa"
+   ]
+  },
+  {
+   "title": "Kelly, Heinrich press FTC over stubbornly high grocery prices despite tariff relief",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1dXaHA1S0o2bTM1cjBlWkhpbnQ2OFpxRGVnQ3B5OWwzUVd2bkNMRTBkenNBMjljdlZlVXRqcXFfanhGQW41Mm9QYXNMUkpScTNZOXZuQU5IeElXaF9XOFNkMWYyVjJSWVIxT2Y1S1NwU0FnX1AwMkFrV19jN1hsM3BPdnF4WFFpVmE5c2RreS1VNmxER2oyZzlBLU1KSHB6b0x6SlFEZzNNdw?oc=5",
+   "source": "The Gila Herald",
+   "date": "2026-12-22T18:37:13.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "JBS Under Investigation: Did Trump Inauguration Donation Buy Tariff Break for Brazilian Beef?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFUyUWVlR1ptdFBsdDRaRkhxX3RadC15RkRDelh4alFtQXp3Z0lYRV9wcHpGd2xQZGJLMjVqZGpiNXhNdllQRVc5MXpKSjVyTGZiQ24wTFZ5MEJkWUZ1ODNPc20wX3pySzFwMTZsZzA0c0pidkVqUXFib2poVzItMkpkRUQ0TmpzU1pJUDR5VzJnVHlRQ044U1NySVN2MDJnbm1lejQ4SXljT1lobFBRYVRMX2JSQVhLT245cjRR?oc=5",
+   "source": "Drovers Magazine",
+   "date": "2026-12-22T18:27:13.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Pathmark supermarket brand returns to central Pa. with 2 stores",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2Z5bW81VmF4dmtmcGM1bF9FTEpJUmZqMTM1Mk5QUTc4bl9QSjlaMFo2UXlJTEI1bHFfcnJNQzNVcFByOGNQTGctZHgxRWZLUHk4U3BWdmNCOFRmOUZyR1JJMk90VmVwcm1rQld6c2d5VUVEQUVHVXVjTkxoMVRiaWZjbVVKZzI4Qi1lV21feFFMaWoyMThUeHJmN1VDV29fd1BBQ0lOelo?oc=5",
+   "source": "PennLive.com",
+   "date": "2026-12-22T18:04:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Lean hog futures firm as wholesale prices rise - CME",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZFNSbGF2T29sUm56ejZsY0xYcVozcDRSTk1ZOVR1dWlMbU5hTGVBRDFkNVpMMHkyRmdTOHRIVzNPTHh2dHYybHY5eWJxYkRBc3JGUldWTFJXLTd3bDRzXzI4eFlEdjFvQXYtbmdNQTFuc0JKVEhOWHpXTmxScFNJWjRHRTJYd2gxY0VuQjZoMWxhbFU?oc=5",
+   "source": "The Pig Site",
+   "date": "2026-12-22T18:00:00.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "Kraft Heinz CEO talks grocery prices, GLP-1s, new barbecue sauce",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnBsaU96TE1PQ2h5X09fb1p1UEJtSUZBR2h1a0NDcTZRZlRtdnVMeEdvbTZEeDNzSHVTQjFnZVp0T3U3LU00ZVV4dTNId3V4S2pkMnltNjZhWk9BT2prRmYxOVNTMTdLTXNaWVItaWFsZ05FaEdzQ3Q2cldfXzZzdlJabE1PLTlBeDNfeGtiZDhvalp2eU9XWUdoMV9YQlJf0gGmAUFVX3lxTFBvZUc5UUhLZ2V4NlFWNnRnNlROSmZfRzRfU0EtNFpNeU9pb0VMbGtWLVFKaGJ1VDJrQktDTWNnLUp4bTZJMm5UNFF0Z2JDMm9pV0N2eXlOSnd4MVJxVjgyWWcyYUZXSEV1akF2d3YwSVo1ZHNTQ1pvYmp1MXd5dGpIcDV5LUJONGpfdjZ0WXFqTng5NjJzaklUY185REFIN0dCVFVRU3c?oc=5",
+   "source": "Good Morning America",
+   "date": "2026-12-22T17:26:06.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Feeder cattle auction results",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWY2tDUVlva3U3Wkk2R0VJSm5Pb1ZraUF6VElMczl4WHdVYXcwV2hxNEpVX25oUXpQd1BvUkhLa3kxdGd3VlJJT1VEUzlOU2JPOHpOXzVISWJHbTUyRFlqcjFSZmNtcno0c3Fv?oc=5",
+   "source": "High Plains Journal",
+   "date": "2026-12-22T17:23:17.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "U.S. Department of Agricutlure extends comment period for proposed rule to update the school meal pattern",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSThDQmVxMzdzMk1ZN2ZycXVJX08wYTZyVFVTNEhqQnJJN3lzRHNxdTAyRFk2VEhXSDczVVpxWGd6bU5sdVJRVkZZY2VaYlNmNG0xeFlpdFpkQXpxeGZUalQ1TEd0clNwQk5kYkVWMGtXTTh4b0ZMV1hha3NhTzZpUDl5Q3Rzb3RzM19MbXFJbUpjenNyc0pQZEtOck1YVTlvb24zaTFsSjVSTElOQTFUcWlabWZhcmZqQUNYYjQ2ckpEQkxfM0ZFUVpQX252Nk9WTXdDQTY4Rm1vaVgxQWFpcFBJWEtzLUNZ?oc=5",
+   "source": "FoodService Director",
+   "date": "2026-12-22T17:04:13.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "Specialty grocery chain closes all 4 Canadian stores while keeping its U.S. business open",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb0FDd053dXNTRVlLTDJnT2xGOEIyNFpPNzRYUGc4QWpKVWtyaDNoZ1NyMHJSQzE1d1VTeTZOUmdPTjNtYnVDX09iNmpLNnFCbDdjUkttTUgwelZYenoteE1ManRlZkdoRUhWTVlONmVCaDhpLUtOOGZkVW5VU2hMZnFDMUNWUUFRVUtlMXlIVmh5Rlkyb0hCbkJWbXlRemxGQXB5eW9JZHVWdnhTVEVkRzU3WG5VSEF6M1NTUUZvRHhaVWJzVmp5WVhKa1NoemJBaDRRR29iTnR2RnM4VGEyYnkzOUhyLVRXOENr?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-22T16:52:23.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Costco’s Prepared Foods, Ranked: What’s Actually Worth It",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNS13bGc0MFBrZUVvV1F2dlphTUNKUk1XVXp6QVc0QklaTkJyNzIta182ak5lUXVzajdEa3FkZGVmUXlXNUVTTnFOQkNxTGtOaWlzUUNNQ20zak50TThqUjNDT2xmcU40bXh5bWFQdlpWc0tNOS04dnVIU1VmWEIxZjVWOGZ5dFl1V2hsOTBCVXFEU1EzYTM5ZVZodzlNeE9vSkFyNWVNNFZJSGpuMkRycEM4WmNBTWJk?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-22T16:50:35.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "WWE’s Jade Cargill Issues Formal Legal Notice Over Allegations About Her Marriage",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IRGhlNnRyWk8xcXktTy02WDM5R1NqVW9LVUp3ZHRhYzFHaHZMZm1yVFBqc01Jclp2TUZGV19QdTFMemtLVTVtOEFvRTR5OWh6cHpjMzVfTS10TThkcDZhdjZhVmxlUnVzMUQ4NE1FQ1JZRTc2RWpGVUl2ZlhvZE0?oc=5",
+   "source": "AOL.com",
+   "date": "2026-12-22T16:35:57.000Z",
+   "topics": [
+    "cargill"
+   ]
+  },
+  {
+   "title": "Shoppers increasingly want their products to deliver more quality, experiences, personalized options and benefits",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbW5qMzlCbkdfb0g5Z3NKNTdhX0FZTkJvLTNBOHUzWWMyNU1udDlzZERWX3dUTzZEVUFFOUJRQkRSaDd0cUhDX1hNMGg3SW16SXkxTkI5R3VRUTB3TkNVQU1YQ1FYTHBKd1NKVVpwTk5HVFFZbTN1dlo2YVpHYlVwVFdpM21CSzVXZEJ1cDduWm1kQTQzRWFIczNkeXJJUUVOcHpaS0w2aHFRbF9FX3ppaENoSWJfUQ?oc=5",
+   "source": "CSP Daily News",
+   "date": "2026-12-22T16:15:59.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "Buffalo supermarket shooter convicted of hate crimes could face death penalty",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSU44MDQ0eUtPcGc1VHJMaE11RnFFXzZ3anF6Ml9XaXFUV29zUTFQQTFnazY4QU9VaTA0SU5qTjByLWQ2XzFYQWJpTFZlODNXOFNNMC1DZ2lkUkVfTnNHZFZFcHFiNGEzYWVPMXNTRmtsRFhoaEVudHBqTU9oM1J0eFl1NmhLTTB0SGdSTndRWndWdGNDaUxNUG8zaW1aQjNGeHVYenpsNlV4Q3g2RlpvTjAzVWFmemFyM0JpSWZ4am41aXd6cE9YbThIdEVyVUZfVjhDLTl2NFNmY1hsVWFoeGIwaXVMUC1FY2lRVEprckFDNC1rMXZyd0ZKTnR4VzdBbHZKR2tBeGw?oc=5",
+   "source": "WXLV",
+   "date": "2026-12-22T16:00:43.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Beef Prices Expected to Remain Strong in 2027 as Tight Cattle Supplies Continue",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDdUcWJjZ2xOcjZLcXBPQ2lEMjRUQnkzWmphWlo3S2QzUVpBZzlaQmp1M3BjUnc1ZEh0WjRqTVlPS25OQ0dJcjFqdjRfRDFkYjZ6S3NidzFvRHJHWWgxQk4ybjh4LTNFVmNsRklUbTl6eXNzREExeW9YcXlYWDVuOXdORkhVaVAtc3daQVpzdjJCLTJIdlhhYm40cmZSbU91S3ZtNktCeTlpbTBOWGx3dkF4STlDc3RicnprY01IMC1FdXR2RFpLMl90WHBlbXM?oc=5",
+   "source": "Oklahoma Farm Report",
+   "date": "2026-12-22T15:44:17.000Z",
+   "topics": [
+    "beef"
+   ]
+  },
+  {
+   "title": "How should the Cleveland Browns adjust their secondary if Tyson Campbell misses time?",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNTElCUDZ1U0lSV0VHX05aMzhQc2xBSXlGQlFma2NvbHhtRjFTNGhzQXhwZzlHMWR2TW5Tc0s5SENpTE9Mbjc2ZmxyMGVvUXMtUlh4Zll2TXNHTnFubGpld1NpbHBTbExzZlpwek81ZWdmdE41SWt4T2h4RGI2U1R2cThyT0xEM1ZkeW91VkkyNkliQXdDeVVJT3dOekxqY1BjbFZBMExlMVBkSzBHR1FWQW5iQWN0YTBmQjJoM19DRVBRbkNmdGU1WFZQTjlVQ0pLRWw4UUpxMjFNVzFKRXNKME5zZi1WQmZOMFgzTEVHVXpPQkZQd21wb0hNbWNyR0lfbnY2TkJuTElsaElqYWxtck52Wl9HbjVLTlFnR1kxWUZ5Vzl3MTh1c1VCMGo4RzlCek92dDVMYw?oc=5",
+   "source": "WKYC",
+   "date": "2026-12-22T15:36:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "WWE Star Jade Cargill Sends Blunt 'Warning' To Her Critics",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkl0NXhEOXh6VkU0R3lnRXBvSW4tbDhJVHVaZ29HemlfcVFjTjNVbldaQTRERThwUU9FbVhPUHVUMFBhYlNuTWZYZ0VVNFZMNlNFSkxhNE56V2dVajVBUHRGZWFfTHE3TloxbWdVb3g3Q2Y2SS1OYlY2ZGNIMjdCcUdWWW02UHJicHdfcUo2UQ?oc=5",
+   "source": "Yahoo Sports",
+   "date": "2026-12-22T15:18:31.000Z",
+   "topics": [
+    "cargill"
+   ]
+  },
+  {
+   "title": "Buffalo supermarket shooter convicted of racial hate crimes | WORLD",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFVlQi13N0NNVDdPcWdCelBVd3pxaVhLa3EtelgzTGc2bkZsUDlCNlo3SDRqaDV1Y3A2Vl9pRHNHSVdPU25URm5IWEhSUjI0NzF2TWIta180NkdIZEFNRDVHX09RTXcteUlBc0ZpYTBMU1VjdWFNX085Rk9BSWtBT1d3a0dwal9NYi1hWTZzYkl5S255eWc?oc=5",
+   "source": "WORLD News Group",
+   "date": "2026-12-22T15:09:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Christmas 1p supermarket vegetable sale causes anger among farmers",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5faGRTRDVyak03dEZPejBpWjVwT2JOaldBbG0wb0MyT2QzbXdMTmxiOUw2MWZ4WHViRV9kTkswck9sMG5mZG5MYUlvWWVVbm82ZzNjS1BuMnNiQzg?oc=5",
+   "source": "BBC",
+   "date": "2026-12-22T15:02:11.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Mike Tyson’s Brooklyn roots and the discipline that made him champion",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGxEb0lCZzBBaTNjcnZ6cHM3Y0hYSG9yRzdGZ1JEWV9yVTc4Vm1RT2tvMktTTkU3SWRLamJOM0QzalNrbXl1M2ZpTUpxNXlQRnJkdXZhdGRtQVNaal9FZUdXWFhpV2FVelNibjlCVkNDbUE4anBzSlY0WW5OMXVvQklwTzRvbjkzdHhMbmZweDFGRnVWUk04SjNzeVdiNm5lc0E?oc=5",
+   "source": "Bushwick Daily",
+   "date": "2026-12-22T14:29:59.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Price Seasonality and Deferred Feeder Cattle Futures",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGxkRnQ2Rjgxcy1fQm9FX3V2WjRhZDkwT0FDRU5VRXNWS2xGMGhfQTlMVVY3MDJVS2pid1JwYXJQY3NGampzeXdOWEtROXhSbHgzN3pyZTJmMzVwdmxHUWNjWG9kclFrMXpSQjF6WnNaLVZMbGhXNVAyNGZOU01ZWEpLdkpWWUp5c21JYWN5dXZOSVdIcDFWQTY5X2VrUGM3WEVDbFhCNHdaNXM?oc=5",
+   "source": "Oklahoma Farm Report",
+   "date": "2026-12-22T14:14:11.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "USDA audits JBS, National Beef amid record beef imports",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWFXaV9vRXRVbkJ2ak9wa25qLUVsV2YzaThRbEdTbkRGZzJkS2VELW5OWlpUX0VZNlpuQkJSNlZnV3ZBZ1RjSm95OF9feEUwSVE5RTFQd2dDYTNZV3RIRTBMV2dkVXdSYUtCR2VDZ0FPc0ZuWUpqOF9yQlAtNnlaNFFiWlZMeGVuaEJmWnhyaTFKc0JQTGdkTHJLa2M?oc=5",
+   "source": "Farm Progress",
+   "date": "2026-12-22T13:22:15.000Z",
+   "topics": [
+    "usda",
+    "protein"
+   ]
+  },
+  {
+   "title": "Cyberattacks on supermarket freezers spoil food, raising alarms for U.S. grocers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1cwcDg5Mnd4ZHRTVC1JRGg2LTlSX0FubmV2QlItQTlmOWJXelJSRUJyVnU3c0FPSUpHMHp5UHVpYzNudUlMNFlIa2ZoR1BZSnNGUnljRmtHa0pvMnZmbElhemxESGZvczBkaGtjVzNxYkpKZDE5ZUlmR0gwTERza2IwN0NkdFJDRzV5Rks1czFZeU5ZY3pYOUpRN0VBczRyRmhSSlhJVlRvNFd3QjhNcQ?oc=5",
+   "source": "WRGB",
+   "date": "2026-12-22T12:51:57.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Cattle prices lost 18% from record highs despite tight supplies heading into 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1c3aWNEQi1mWWJIR1hkOFJLc2xkVDFIVEFjb1M3WFRmUk4xbUc1ME8yR1pVQ0pWMElwWGFHR3NqcGZHTm5vZXNTUFh0OXJsX1FzNXpXT1pLbUhYaUJhRWdhSjVhcjQ2dEg4TmFzdUx1Y0hKWWpTSVlQd0RWWUpQdkJYbjVQNl9tTmMyNDlMU0U5bTN2Qnpr?oc=5",
+   "source": "AgroLatam",
+   "date": "2026-12-22T12:40:41.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "Inside Look with Tyson Alger and Ken Woody: Getting ready for the Alamo",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0p6NFBvNnFsT0h6R09rc0JUS3dOeHJkRURLWl9DMGxWR2xDRkJtcjdWU0tNYU9sYkNMU2JmX016cUFxZ2FmbG1SVjZ0azJrVkhudTI2eURIM3V4V3MtanJrd3BxbVFsY0gwS3ZFUl9xSXU5LU5nTGNUWDNOZXFSeGxtcnlhSGlpY1BFUFBZdUU3NWVWc2kwUFZjcklYVnlYcS1PTTVyWmFKaFZieXpJWHZGbkpoazZLWVhCU1UwS2lmZWFfc3JhVXRiTTI?oc=5",
+   "source": "Lookout Eugene-Springfield",
+   "date": "2026-12-22T12:34:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Cattle Markets Analysts Share One Word to Sum Up 2026 Cattle Futures",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjI0Z2ctcW4wVGFMWTVWZEJ5dUctZVVGVWFhbHliWlN0dHZubTl1dXBfZlBPUm5WRHJEQURPWk41U3NabWtQUWlBTm92NTRkdW1JX2ZUVDVLcTM1LTJUQi1zX0NDZFFNdVNlNE5Nc1pwc2RVRmVBc01VeFhrdUxVakZBdE9icDJXSGR1NGwwMDR2OUtyRzNUTEFQTkJqOFpuWEVuUzVkVDk?oc=5",
+   "source": "Successful Farming",
+   "date": "2026-12-22T12:00:00.000Z",
+   "topics": [
+    "cattle"
+   ]
+  },
+  {
+   "title": "How New World Screwworm Spread Across 3 U.S. States in 2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazlCMUgzS3ZsUnJxVW9WWVpuOGhvdmd5UFVBN2ZHSV9TM0x4dEV5UjBkSFNlc1lFeElnNzV3M1pEOFJpUnFnZjNQUk41N1pwM1RUWEJzaDV0UElUd1p3Z0V0Z0NqN1AxY0gyUGVuYTVpeWNvcEx3NExmbDM0SGMwel9OMWY5WHgyeHZiWHlvMHZ3YWliOEFzaHVwMA?oc=5",
+   "source": "Successful Farming",
+   "date": "2026-12-22T12:00:00.000Z",
+   "topics": [
+    "usda"
+   ]
+  },
+  {
+   "title": "Imported Beef Prices Climb as Korean Beef Costs Soar",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVExPc0xpVThzdWs1R2RJZTRvMWYxSG5UWkJzQmYyRnNlZ2dLLU9kLURxTHZLQmlQMlY0OTRjNml5b2xUbGpPQkxYcnd4eGZzRkU1XzVlR1k1WHNSVDVnYkNpRUY0WU5xNEFrdDJ5dFlWWWRHd3ZmVTNnbFRkeUhGeGNfa1FLQmNMaU4yaHVnZzZIWjdSaFVUN0NR?oc=5",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-22T11:52:27.000Z",
+   "topics": [
+    "beef"
+   ]
+  },
+  {
+   "title": "What’s on the Menu for 2027? Five Foodservice Predictions to Watch",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0JTeFBBV3lTd3I4RGFjUG9OWFczdWZ5NnZrMWVBU0dRZ3AyMUIwaHg4RjJBaW5QUHNkNGl3ZzhXVHhwb0FtSU1SS0Q0aHVmTE8yN3RKeVlYcEYtcmhEM1VDYm9PcklwUnF4R1NLRHNwWU9zVndJaW9vSU1vMVVfZWtPWGl6azlQZG52MV9XWTM3VHpmOWNlQnRuZ0lQcU0zY3F1RFc5WQ?oc=5",
+   "source": "Modern Restaurant Management",
+   "date": "2026-12-22T11:03:00.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
+   "title": "Ring Container Technologies Named 2026 Packaging Supplier of the Year",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1dQSHQ4SG1KNWdqbjYxbUNjUGtLdnhvZ1paSThyTlJiWC1GMzlPdlZlUXdoT1ZpeXNaTEJUSVg5bEZhRU94T21TTXc4VEtLRDlGRUZlSVFtZ1I2aWZsc0ZBMjhrTnJrWnBmeG1QbUFzcjdBRWJfVFpPZ2JzR044bHdFejFHdGgyLXpmMHN0OHFsajZHM1h1cnBfX1RBUHFibXlJS3Z0TUdKaWpEd0RyQ0c3SEpQUQ?oc=5",
+   "source": "Prepared Foods",
+   "date": "2026-12-22T11:00:00.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
+  {
    "title": "US jury convicts Buffalo supermarket shooter of hate crimes",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUdGS3FVbnhvS3lWUG1id3ZuU0FEeUpZWlk0TU1LQnZlcE81RmdOSFJJQk5DRTA2bE9nd3VSc21admdmVkFWaV9WQ3RqMUNEYldwVHFWTDJGRWtQN2I5UExSaXZtbi1oeWxBT0haN0h5TkM2aUNNaXBGNWk5WUdKRVZfaDc5dFZMdGI1SGp5cjkwMGxOa1N0VUFKc19rN2doMzBF?oc=5",
    "source": "Anadolu Ajansı",
    "date": "2026-12-22T08:59:07.000Z",
    "topics": [
     "grocery"
+   ]
+  },
+  {
+   "title": "NEWS IN BRIEF: Tyson chairman gifts shares to foundation; Allen’s to carry state water brand in stores",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3JScmJWZU5NS0o3R3BSNWRjOThLYS1pSEZvS2E0NWZ1VXplWDF3X0dfS2JrN05USi16Mm4waTBVdG1YYy1GOUNyY3Q2bE5Bd2R4UUZjcE1MUU9TNDVDbU1UdnMxWW92YnhRRk55aGo1SzNNdy1Ja2EtdXR2enZaaXpZSnlBRnVPbTFDVkMtYmRNODQ5WXRwTGlQTDRzZw?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "date": "2026-12-22T08:35:00.000Z",
+   "topics": [
+    "protein"
    ]
   },
   {
@@ -1563,285 +1843,6 @@
    "date": "2026-12-18T20:00:00.000Z",
    "topics": [
     "grocery"
-   ]
-  },
-  {
-   "title": "WEST SEATTLE HOLIDAY SCENE: Santa at the supermarket!",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ3I1T19WVzhXSFdxU0had19vZTZUc2hsaDIxREk3aDRGSVQ5QzRGMVU5YnRuYWJ6T0JxNHIyX3hqdUZMVHBRbm51aUF2S1gzZkJXOEJ0X0I1bnhMcEhyalhpUkxWSVdDelFzY21wVWtIbGh5WENidnA1RFVPcjRxSw?oc=5",
-   "source": "West Seattle Blog...",
-   "date": "2026-12-18T20:00:00.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Tyson Fury’s manager claims 38-year-old looked ‘washed out’ as he criticizes recent performance",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWG04cFNsQ0hadllhaFQxVzRXZFZwZWhHZU1sX0tGUEVCUEJJTHdyVmtYV2psVUVwSDhwbHdQT3BWLTdtWWFCZEJrLTB6TkQ0dW0tMGhGN25Icm9wSU9TN3RIUjVQLW40NnBBNklPU0xFQ1ZhMWRXWUkzUEJhdGNLbWJDTHEyXzNBU2NNM3VjZnlkVkM1dEQ1al84NWljVjJwYVY1MzhoaHJSTWo3UmFZM2tNVnVnemxzYjRRRzIzUndGLWF6XzZN?oc=5",
-   "source": "Bloody Elbow",
-   "date": "2026-12-18T19:00:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Cocoa Prices Soar on Dry Conditions in West Africa",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU12WUNDUE5uXzRkVGFOXzhURzVYN3RUTzE1MUFRWXRLUEd2a0xyRGQ2eXFYNzgxeFpCbHUwZ2tOaTJwUERJbUhBTkZlV1ZNWElhUmtocG5iNTJ6ZmstRlNlVTFkVG02YVVYVmhvVzlhRC11c1UxemM5Y3J0bmUzRVlR?oc=5",
-   "source": "Nasdaq",
-   "date": "2026-12-18T18:48:00.000Z",
-   "topics": [
-    "cocoa"
-   ]
-  },
-  {
-   "title": "Boyer’s to close Shenandoah supermarket, creating food desert in town",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT0ZKWlROYmM2UTR2Y0FWVzJqWXhqc0NiS1Jra2JHUDlJOE9zbmNCMTNVQWVtc3p4WXhUbXBvTmlzOVU5WGhBSFJCNmx3SEpXZHlKRS1HQnpoUE1EUkpzTUItRmVCbkM5THBtNnhqWmxYZnJybV9KWS1DdDdxYUdlQ1ZHTjNGcmE1eTFLdTZnMVZpa3RPdXRYRDJXYlpVZmM?oc=5",
-   "source": "The Shenandoah Sentinel",
-   "date": "2026-12-18T18:47:16.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "EXCLUSIVE: Brazil's J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRm5OZWtXTFFoZXFWN2U5ZXBHZ25BNS1PcjZfcFFDRmdVYUk1RzVzM2ZheEticjVlTTBRZ1Z5UnFfV0R3X00tNUxmUTdiVzgxRVk2NVpCNnVFNHdObjVtcVhuZVR0Qk9YcE1wR3p2UWdDSnFwUmhNWHBmNmJ0MDQteUZTUnB2ODVuV01zQlkzY2ZsX2pRT09jTDdIbUd5ZGwwODA4bUJQUGdqSHJacENneXR1M0xUdlE?oc=5",
-   "source": "Reuters",
-   "date": "2026-12-18T18:45:49.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Jade Cargill Breaks Silence On Her WWE Absence Following Survivor Series",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcV9TbElHNkJWQ2JiUjU2R0Zkc0k3SjFLeTNXMXZoS2haTm43N0NNR3ROLUxncHRJbjEwNVdQUDRyWUFWUTVzdDJBaW1BUXdsMEJKcVVmZUp3d2tneXp0N3BRRHVHNjVTTS1KX1R2OUl3OVBCanloSjNJOHB3U3ZMcHpqY2c2aVprdmVrM2s5MTJZeGh6dl96eFdTQVV2eENkZFEtQ0p4WV93Y0p4Z2JrejcyVUd6V09jUzRkUmpyclJmZHNPd3FlU09DYlZnTDhWN0ZN?oc=5",
-   "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-18T18:44:57.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Exclusive-Brazil's J&F, owner of meatpacker JBS, aims for investment grade rating from 2028",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMFJBWEtCRDBGREZLTmxpRXlwVW9lZ191VEJ6RGdUaUFSLW5GRW5oMHk5ZDFhZHBRbWdHVHluRHJQMzdfMVN6S0phUXo4My1WU2ZFNlE3SFFWS2NmZ1A2T3p0MHgtaVoxLVVCWU93eVBiUllzR1FCLTRSZFZPbUVJTVZ2bUxzazFlSU5JZjF4RFRGUFBybWZiaVBzU2pzOXlHUmlMX3ZUUm5IRzVXdWllSzNkeThlMlZ5aUgyYWthU3hZUlNtdTBNTkNnNm9LNHBEZXUxeDBZVjg5WDdHeUdkMVl1azRlRExCdjhlREhCN29fTzRZd2x0RFhZMTl6Mzg2cXI3NFhscWY1WVNvS0FpdFlBS1N1ekE?oc=5",
-   "source": "The Lufkin Daily News",
-   "date": "2026-12-18T18:20:49.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "WWE Rumors on Oba Femi's Return Date, Royal Rumble Expansion, Jade Cargill Confirms Absence",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXNyZE5mNGs0ZGhPU2ZKVEhMdWxSLS16VUpvMFZHS2F0Q2ctRXJvUDJtbXhFNC1XZDZfX0dRMmQ5bVRrTVNTWmlLeWNSMktfaDdXSW5Gdm5MWUZ5U3lUVDB6bzlyMlMxVmllRExhTzZUSkNmQm4wM1NhbVlwYXpmSXA2V0dqS1lDR2NpWmFnR0UycDRNb3Z4eWZQME5raWFtbWNNOHh4NWRKUkhGX3hGMnlrZlRMWk5sdVBSX2FnTy16aFJRd1EzZzhR?oc=5",
-   "source": "Bleacher Report",
-   "date": "2026-12-18T18:20:03.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Mobius Renewables completes RNG project at JBS Hyrum facility, recovering energy from industrial wastewater",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTmYwTFREaXZzRW1iY0lWcGlyTEZxX1RySVAza1dYNkluWWRPUUxaWVRwS25OaTRra2pxWkxEOGRtVFc4MGRMb1BRVXktVUVaSjViaEhTelBKeEVHM1lsUW9LWFZRUkUxX1ptSktPMzBaWVZWY2dGRnQtWGltMnplRzZuUjBrVTl0OHlVcVhwd1U4dENtaURQWmR2ZVp3Yll2bzNXZVB1UWFDS0RFU3U1ODV0WDN1cEJvQUxUQXZYWldWRWIzbGNzM1g1d25kX1hNa1ByNFZFN1RUd2M?oc=5",
-   "source": "Biomass Magazine",
-   "date": "2026-12-18T17:49:09.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Backstage Update On Jade Cargill's In-Ring Absence Since WWE Survivor Series WarGames",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYy1KV3otVFlIZDItV0VpZWZtQlE3bjBCTWVBWXRUWHVWUm1IRmpXaC1qbmxTdHc3Ykd1S2FBdVJIaFhXY1V1VjZOaExndmMzVkZ3ZGJYTFdoVkViR0VBT1BSQ1J5ZHhzc0hueUEwZEhxOEpnN3lLQllSS2hEQlZya1lEcUgxcHF1ZWYxaHFGbVZ6N0daako3S1dTcWpkdE5UdEhFanBwdXJMRkU?oc=5",
-   "source": "Wrestling Inc.",
-   "date": "2026-12-18T17:24:04.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Cattle Futures Extend Gains Despite Lower Cash and Beef, Pre-COF",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaFNlVFFtNS1nRU94TDdIRi13Q3IxVnU3WE1qWGliUHd3REotZDU5bVZ1S0FpYUt0RWN3dDJSQVFuR1FIN0cweHlTaFplenlIczQyZ196aURTcnR5Q1dCcDhiNkc0N1ROZ1h1TklIVWNjVjRqc0lDUG9acVRnN1lwMW9QZnJiU0ROTzBiVGtnaWEycmZVTVBVX0tMZFYxUUFHSHkw?oc=5",
-   "source": "AgWeb",
-   "date": "2026-12-18T17:13:00.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Top Products 2026: Rising cocoa prices melt chocolate sales",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNci1CVk1iWWU4N3pPNmk5ZmktVHp5MDJGZ2hYUFRlaTJQMGhhUmprbFBlZkRGRG5tUTlQSHIyMWdlT3N0MDk4NDVxN01BUU52Q1JpcE1tUTZRcjZEM3o2YkhOaEJmb2pNaHgyLXBsQ1NzVWNPdGJ1b1JqNXl4X19NbGFEY1Nhd0ZqXzFKQkRJdkg1VklPSVdFZjdBVGpnSjlYRE1n?oc=5",
-   "source": "The Grocer",
-   "date": "2026-12-18T16:55:40.000Z",
-   "topics": [
-    "cocoa"
-   ]
-  },
-  {
-   "title": "Catching up on the year in space with Neil Degrasse Tyson",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PRVFhdVFXaUpOOXMyUVZ3TmJnQ2FxcUpmSE1Vd2I0SXNtOWV2dFU3TzNKR0ZmNjI0bFcwYjQ4MEsxeGJ2QWc4SHJjaW1mR0YtYzY4RmlrTWFnM080ajB3a09XYw?oc=5",
-   "source": "FOX Weather",
-   "date": "2026-12-18T16:51:54.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Jade Cargill Announces Sad Update Hours Before WWE SmackDown",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDQ5ellqMkgyTDZuM0tRUElxTnNpUE1zODEzbEtHZkNiSHRYUGdwLXNsY2w4dEJpN2RTT3JHRHpTSG1sQUx5ZHZVNjM0RWF2d0w3MDBJcHdvSHhpSkdyUEpsUEh3SUlTY2xKNEJtbFg0OFQ4Q0M5WTZUODFYYkJ0OEs3b2dXejRHMDk3VC10ZWptbGhwdHc?oc=5",
-   "source": "Yahoo Sports",
-   "date": "2026-12-18T16:31:30.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "supermarket meat department",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUtERWdqRm5XTVlUNVpWaWRvUm9HalhUeXo3ckpPV2RNdXFObVBBWU10ZV83T2NXeVJudElXeDl6WXRRUE0yeTlCc2pVOWdwRE9SWUwzNThpeFcxamVqeU45OGNPRUNOcGxKbEV3Tl90NXBfZnlpTjJUbjAwakhleHBfYjg4bzY2NGdoUTFUQTNWUWN0d0hYSXZCa2E?oc=5",
-   "source": "WQOW",
-   "date": "2026-12-18T16:25:26.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "AP’s Tyson Fury interview sets the pace for wide-ranging coverage of his bout with Anthony Joshua",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVXc2X3hOV1YwS2VNdWhSNEN6Tngza25kdDdZcXdhMGhFdEVoLVg2ZzkzODF5QURLaGpmLXBJY05HVC1yNC15dXhybk5IaXVtd0ZJWklGVU1sM3dYeEVwbFgzblhFUGJObDMycE1uTVBWdUFBODVCVFFUYTd5QXRzME9VZ1AyUHVfWkpDTHNJelFwR0taWnhTUGVBREZVb2RFODRTUjA1X0tMX1BYVUktRXlfWFNfSGoyVXFaM0tfNmpFMEhqbS1KZzQtNFBTMF9qaWEzdUNORllGbkZDdkFpSWlTVFBKWlVkWE9zSlpRYTlqVmpGa1VkTXd1WnZfMVVGSkE?oc=5",
-   "source": "www.ap.org",
-   "date": "2026-12-18T16:05:41.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Oleksandr Usyk: 'Tyson Fury didn't box against Anthony Joshua like he did against me. I don't know what happened'",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU0Vnal90SmJBN1VudTNEb2NzLUh5RzFNX3Frelc2OV9lb3RkNE9pakJBczIzLWxoTmRuQ2NxZWhZdHp6WnFGR19XekFPZHpzMXdiYjh4TkxnbzFmQklsZDdKYWdFWjRrTjJIb2ZmN3N1YW5IMnlUdDhlVDZkZXU4THZ3bUJJUGFNVXd0eDJJN1oySEw2Ry1tcmNUNnc4cVpGdlFJeEZNZmc5SkRXYXo3ZDltQl9idndGejI0enpDNk9HaEdVelo1MGZjVkdpSzhIbW5RVjRoZmZuTGhLY3lwOThadW8wRy1MSmc?oc=5",
-   "source": "Sky Sports",
-   "date": "2026-12-18T15:58:34.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Fine Fare Supermarket This Week’s Super Sales",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2p1QWF2V05IZVVwcDc1NFdka055RXJYdzhkR3pDanZOYWMzd1FoTHhqZ2psMjlxQUQ3VThOal82SjR2V1F6MWFPWXNyZWhxS2ZnMXhsbUVhWlNNeXlfWHFnQ0dINzVMdVp4d3RGMjR3LU5zLXdjSVZ5S1plZm15V0NMNW1jX19qV2c?oc=5",
-   "source": "The Link News",
-   "date": "2026-12-18T15:28:10.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Popular student supermarket to roll out AI-powered self checkouts",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRVFiQ0g0ZkNMMjBHakFNWUtaWkpjYy1VMVVqeXBnTDJTTGJwWUNfSWNnVmI3WHV3VTNkWGt0ZG0yM29JaUdqSkNSTzVlR0FDSFlHQnljLW1IZEJUeFVUbWtwMFJqWElHMmRJeGpZcmIybENnd0J4eHc1cEhFLVU2aXhOMXBWYnpERDVxOFhObXlkZUltNHh6Q0dGdw?oc=5",
-   "source": "The Tab",
-   "date": "2026-12-18T15:28:01.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Popular Grocery Chain Expands + Indoor Golf Club Debuts: MA Business Roundup",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjI3eVNsWlI1cURONGY2ZFlWRGQyRk5fWUxkRFRibldOTGpudXN4LTVHWk14UlM1U29NWkE5MVUya3d6OGRoRVFJMUhnMWx3R0hKaWRUX2RwSlBBbWdMUThMSTBHQm9VdmhaM2NpWG5wQll4VVBJX2lrQ1Nub3pBSnhzd1FEV3lUR0dlMG1fQlNTT2FKaHpZVjFpa2hqbDNrNDhtNld2ZUNCZm1PdFAyREtXLTRkUdIBxwFBVV95cUxQMThkcHlSZUpwa3pCVjlITnEwSllSS2ZnSnBxVzZBWEJ0WE9INlJtUFczVHU4RVd1UGY5bG9oWTR6a0xiZ0dpQjlHQW1BWjFjaUNSUHdoZXJxWDlwN2hFbGp1eHJIMUtaM3hPcE1zNzYyQ0JOcGJYdVV3SElCMU0zTnM3SFg3VzVQNEI2bWQzYy1TWUZiZ0JGNi1YcWxmMjd3V0tmUmwzbHZNYVVqdzFOTEZ4V1dhWEJXdVhhTDl3eGE3XzhCMnQ0?oc=5",
-   "source": "Patch",
-   "date": "2026-12-18T15:10:51.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "A taste of what's ahead at Winter FancyFaire*",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMDYwR21PYXBrYk12TnliUFJHNWpwRjdQa21zc3dSUzJueHd4WXZtOENZYXVIQWY4dS1iQ1pzM3BCTERNY2l2bDZSYUx4OTJHUnhRTU5KejlCVm5XRHQ5OVdqejNCb2VoS3dYNWhkQks1Q2NSY2lYdDN4NUcxdDJkQ0NBdmJBZXVZa0ZXOXRfQlY4YVdBQU02QUJWTQ?oc=5",
-   "source": "Supermarket Perimeter",
-   "date": "2026-12-18T14:58:40.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Australia clears JBS-Danantara deal aimed at Indonesian protein growth",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDNmSFF1c201eDd0QlF2VGRvaXpfSWtaWWtTWmhCTU9adUtWOGp1T1ZVc0VLSUJjeV9wbm1pMGhZbEZ0alBGLWg2R3htT05MS2lzOTNULVNTWWtSM3kzLTYxbmNCUEFwVDNZa0xoUGJPeEdQOEZKWndtMUo5b3dtazBUTlBZRHJqWE55Q2pmZzRjUG5GUFNSWFQzZmdQUFBTWTRRdzc0SG9rX0xWeVVlaUFjMjg4S1JjWnJXSjRRczFOVkhJ?oc=5",
-   "source": "WATTPoultry.com",
-   "date": "2026-12-18T14:40:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Consumer Food Trends for 2027 Reshape Menus and Innovation in Foodservice",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS1llNlBnTUJtdjg4cmpTbWVRWXhZYWxGejBSZXlTWEtvTmxDT1B5ZXZrdERpVHlhTXBkYkN4cTZIaWtwdEJXbEtvb0V5bFFIeWR6cDZ1OXFTMTZlbEZINF9jNk1WYkVQUkFsT0NrdnZiR0VIYVhLcE00U3hCVUdNUGFtN2pxOXNlVWhJaHJYZHp6cHVkVlBJY28wR3BST01weU96LTlXUXdmV19FTHRFZExMNXVzNFRvUVFXb090al9LRldTUWthbTJxVmV4bUE?oc=5",
-   "source": "www.foodmarket.com",
-   "date": "2026-12-18T14:20:11.000Z",
-   "topics": [
-    "deli"
-   ]
-  },
-  {
-   "title": "Farm Action: Fueling baseless MEATPACKER suspicion",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1dRVkpUOXlTbWFmeWdtM3c4S0doN2VNYndQY0dqeG1PRG04LXdoaDV5dk5GSmNOTXNOWTdfVnhBVnN3b2E1emNjRktwa1RETzZxLUNqY204OUtRdTBPaUl1SF9zSUxycURybzlzZ28xOVIyZEFtSV9VSTR5b3g1RGFyYjR6NFFUekdaYXAwOHk3VmlH?oc=5",
-   "source": "Beef Magazine",
-   "date": "2026-12-18T14:07:21.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "2 Supermarket Stocks Poised for Growth Amid Industry Challenges",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON0dqZGhhODRvWXFuN0VpVW04c3ZnOTVrcER5R0xHVUJrQzJ1dG9wR1RsVUR3SWl2SGxHZlpmR2gwVmNWS2xtVkRlQ2JfOUszN3l6QVNOQlk5WVo4VjNyenpPOWI4MVRnMlpHOS1JbDdGVFBYSklZSlJ2TWlNSkxDUW5WVFBucG5ScUpvRlJnb3IxYUxXcE83RVhtUFI0bk9jSnFKNlZlNmR6V3dhcXhmNEtIOWdVbmxQTWh3?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-18T14:04:00.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "USDA’s Rollins announces beef compliance review",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Uel9xV0MycjAyN3hlcWpfOERWbFdON1pGWEluSjJ4NnNIdm9OdkZHS1RPYnJkWVQ3TzE1Q1VXdDNvMEFLNnozRzNZUUY3WHVDdFdmWG5iaTc0enBBSm1naXZfYjJjUHFxdmdrejZ2N1FrcFJoUHBlUEx6enBycUE?oc=5",
-   "source": "High Plains Journal",
-   "date": "2026-12-18T13:59:59.000Z",
-   "topics": [
-    "usda"
-   ]
-  },
-  {
-   "title": "New Orleans Saints News: Jordyn Tyson and Oscar Delp could have big games in Week 15",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeUpiQ243aHY0LUxhWWZmS1ZjU1dRbGhXQ3NzQkJxWmRseGJlRVd4S09hVjh2LUF2c29BNXpxUnh4cG9NVFVNVlY0LXZHS09QOHZ1czdBRUtkVXdaNU1EZktmUzA1UE1GM09HaWF5bFVMWlpjOTVoSmRJYVNYRHJPc1E3OUx2UlhlU29QeWZR?oc=5",
-   "source": "Yahoo Sports",
-   "date": "2026-12-18T13:22:16.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Live cattle futures rebound ahead of feedlot report - CME",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUR6MnVlYTA0UkJ6MEJfR2VidlFiWEdGM1ZuRmdqUko5elJ3WGwwXzFBQWlETG1LWHJ1MXF4YWREM29lRjMzaWVJXzJMM0dEdS0xemNhNWNZQ1JyWjBjZm5YeFduM3ZqbU13cnNjdDMybE95YkMyWWNXLV92MU1Qc3hmR0JoUEJJR0xZNEtYVVhOcHRk?oc=5",
-   "source": "The Cattle Site",
-   "date": "2026-12-18T13:20:06.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Jade Cargill Confirms Indefinite WWE Hiatus For Recovery Following WarGames",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnd5clJQM1VLTkxaOTQxcmQ3WG81YTZZdWt6VVFTVThxUUU0aHo3T2RvdkEzLXk3QlJPZE5wM0FzTjdFQXhRN1pMRUpTbnhmWEdDdWZPVUZNM1VZZmVCaEgzM2tzYW90QzB6OGhvZnhQYnU0cWR6NU10NFRDOUFtbm9YTHFFSEhCcWdmVlh6elFZVG8zNEJYUjQzQQ?oc=5",
-   "source": "Athlon Sports",
-   "date": "2026-12-18T13:20:00.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Los Angeles-Area Grocery Prices Rose 4.5% in the Year to November",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiT25wOVVvQkk3bDdWeEZUWnV5NGhlOTZIUXJ2REJMWWVEY3RhN29aMGRKOWxnRWpWN1V2UUxpTWhsSTRmSjBOdkpNY0k1d2FITDZXQzZtMUFzTTdFRUtDX1B3am9zcloxM2VJM2N3WGE?oc=5",
-   "source": "International Business Times",
-   "date": "2026-12-18T13:05:00.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Dietz & Watson Expands Smoked Sausage Lineup With Four Varieties",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnI1MXZTMjY5d1Q2Qi1QSWx1TTkwYWRLbEtOQS12ZW9oNThQVnQwRGZnYTM3TWxna0xvZ1RNdVd0ZnYxaW1oZUtXUUlOWi1VaHZCUFAtUmN0TnZnS0p2M3JhQ3h4bU9pRkUtMjVLVm52SlV3ZWhDR1FVdmQyeFVtdl83Q0ljdFU0Y3hmV2o3RlZjN0VlOHA3Qi10U0pzV19odmhHS1d6cjIwSTdVTVJPZ1lR?oc=5",
-   "source": "Prepared Foods",
-   "date": "2026-12-18T13:00:00.000Z",
-   "topics": [
-    "deli"
    ]
   }
  ]
