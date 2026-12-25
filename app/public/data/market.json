@@ -1,52 +1,52 @@
 {
- "updatedAt": "2026-12-24T18:54:43.295Z",
+ "updatedAt": "2026-12-25T00:38:45.201Z",
  "slaughter": {
   "source": "USDA AMS Daily Livestock Slaughter (ams_3208)",
-  "reportDate": "2026-12-23",
+  "reportDate": "2026-12-24",
   "status": "final",
   "cattle": {
-   "today": 106000,
+   "today": 58000,
    "weekAgo": 109000,
-   "yearAgo": 49358,
-   "wtd": 326000,
-   "prevWtd": 326000,
+   "yearAgo": 0,
+   "wtd": 384000,
+   "prevWtd": 435000,
    "lyWtd": 293274,
-   "ytd": 26846364,
+   "ytd": 26905671,
    "lyYtd": 28784831,
-   "ytdPct": -6.7
+   "ytdPct": -6.5
   },
   "calves": {
-   "today": 1000,
+   "today": 0,
    "weekAgo": 1000,
-   "yearAgo": 595,
+   "yearAgo": 0,
    "wtd": 3000,
-   "prevWtd": 3000,
+   "prevWtd": 4000,
    "lyWtd": 1729,
-   "ytd": 92310,
+   "ytd": 89065,
    "lyYtd": 116118,
-   "ytdPct": -20.5
+   "ytdPct": -23.3
   },
   "hogs": {
-   "today": 442000,
-   "weekAgo": 492000,
-   "yearAgo": 183163,
-   "wtd": 1438000,
-   "prevWtd": 1474000,
+   "today": 210000,
+   "weekAgo": 496000,
+   "yearAgo": 0,
+   "wtd": 1628000,
+   "prevWtd": 1970000,
    "lyWtd": 1167811,
-   "ytd": 125050124,
+   "ytd": 125242983,
    "lyYtd": 125457893,
-   "ytdPct": -0.3
+   "ytdPct": -0.2
   },
   "sheep": {
-   "today": 5000,
-   "weekAgo": 6000,
-   "yearAgo": 9007,
-   "wtd": 23000,
-   "prevWtd": 24000,
-   "lyWtd": 32539,
-   "ytd": 1836898,
-   "lyYtd": 1918900,
-   "ytdPct": -4.3
+   "today": 3000,
+   "weekAgo": 7000,
+   "yearAgo": 88,
+   "wtd": 26000,
+   "prevWtd": 31000,
+   "lyWtd": 32627,
+   "ytd": 1839605,
+   "lyYtd": 1918988,
+   "ytdPct": -4.1
   }
  },
  "retail": {
