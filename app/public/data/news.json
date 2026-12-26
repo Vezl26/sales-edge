@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:16:11.751Z",
+ "updatedAt": "2026-12-26T17:44:05.208Z",
  "topics": [
   {
    "id": "beef",
@@ -40,6 +40,51 @@
  ],
  "items": [
   {
+   "title": "Sklavenitis Supermarket Hit by Second Cyberattack, Customer Data Exposed",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd29CV0d2VjN5VV92MVRqOFNZRDE5WDVlR3Fja1pUUnZ2bHhwTFBPQ0tiTzBBYzNVVjVpVTFOUWFObWhCMjB6b3J2c2ZTYk84X0xpendjbnBXOWU1ZDVjZjNPU2xpYUYzQXdHQUNoaDY0cjNkbkQtRFNEY1ZPT3J1N3JhM2FwbDhmZ0hYcUJzVXRjQzB3MjVYeWNsdEQzNGszUE5JaXV3?oc=5",
+   "source": "tovima.com",
+   "date": "2026-12-26T17:05:24.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Fire burns home, closed supermarket in Lansing",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHotcHM4Qk5FR0ZXUFhvZnk3X2V4d3ROT1ZfTnV0V051ZnVlOHZGdFl1YWgtSktxSHhYSVRGUXpzLTlHdDBURnFKLTgyLUhEZnR5eVZpM0RqelBWYkp3R0FDd3J5VmJITTF1NWtnWmttelRPZVNPRWx4U3JBeWJqdW1mSXlDd9IBiwFBVV95cUxOeDJpeEZ5UWQ2UVNkUFBTNkFISzV1QTc4UVV5ck5vdzY0MzZRY0hveHJkVVFqZERRZ1BXUmJmbHRvUktpcEtWRDc4RlFmVzJjTHhROUxNak5rbjUwRDgzXzRfY2l6MVh4RVVPaW5mTzNSYkpXblRac3YxUkYyQkFCazloemhGQVU1SGdF?oc=5",
+   "source": "WLNS 6 News",
+   "date": "2026-12-26T16:16:55.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Discount grocery chain closing California location, impacting 76 jobs",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZC1HQkU3WFpLTm1ISU9FMWFoMXhwOUxrVzJOWEFOdDNtaHVVOFptV3dFNkU0MEdSS19GQW9ZaXBORlR5b2hJVkF3VDFuZEN5RV94b2F0RV9qemNVWTdhYUtOUlBqWXpabFg1Sm1GZzNlV3NDVzVkRmJVaFdKWVFaSFc1Z2tBOHpUaGVwX1dpSTJtR3F2TW9WZndYRW9lUTl5R3l5aWcyR1RKbU9IeGFuc3VnUUdPTXdJV2Zpek9HZXZmSDQyMXE4cVFTeFdmVXNZ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-26T15:21:16.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "H-E-B is spending nearly $5.6M on South Texas upgrades. Here's where",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVkpwLTZlRG9GUFlvTU82aFVTQXJpV0xNNWVUcjNYckZFdzB3clR6NEpXTnZBN0VOMzM1SDhOWnl0Ty1rYUZ2b0lILU1ieU1hRVkxUERpbUtxRXAwd0JQUnlLVHRCNEFSd2xhOVNqYWd4VmtfWE5pUFVpWDdIMlk0aFZnMjVqeE9xbWtmcVRaVzZvTFZEampNU3VGOEpxMTFmQ0E?oc=5",
+   "source": "MySA",
+   "date": "2026-12-26T12:08:36.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "I’m conflicted about Costco",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVdPcDlXQUxYWEI1S3ctMUUycVRFZWZkbHpuSkxCZVpkWEptYWpNR19naGlLWWpxbklsRzAybUQ0akZ6U2pkVmo1MWE3WF9kUVJCQjdQN0M2UzZ4Ujd6eXdNUzEwdlNKNERIQ1E2eE1NTXB2VW9DZ0hiYzFMYXhwRWFKNXJBMnQ3S0dNdQ?oc=5",
+   "source": "Berkshire Eagle",
+   "date": "2026-12-26T10:30:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
    "title": "Chocolate lovers may face a not-so-sweet forecast for 2027",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQl8xbTBBcjFEcWdBMWNVTG1HMGRsajd1TThBRi1lU2E5YVljM19LWWlGYVdUa3RYVWpnWjc5Rlk0LUZjWE5KZzlZQTUwelFhbXkydUhTanY4TkpaZlRqeDZuV0dvaUZCVU5KdkFlNkRJZlhiRi1FT2ZCenRkV0Q0WFJiN3ZnMEFKdUVZekpoVDZTdG5qNVFORFk2Z0VydDZv?oc=5",
    "source": "SAPeople",
@@ -50,6 +95,15 @@
   },
   {
    "title": "Rumor Roundup: Bayley’s big choice, Stephanie Vaquer, Jade Cargill injury, more!",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVR1Sk9pUDlMOTF6czhuN01pM3M0UEZDdDJSdmpLcGViSWR1Sk4taWRPNzF4bVpiNlFRWXRZeUZmUU5kUzk0b1hsZkllb0JOSXBmZlVKQndYNFFycnE2UUliN3JNTjlpb0VxNGhxd2xldHo4QWgyWjFhS1JLbzNHYjYwb1dfQ1doNjNVS1RMMzYxZl9Vdi1nbVdBMm16d2Q3alN0VHhRRTlJTXlhVS1lanViSFRtWENnc243Z2VraUZEUk8tbl8yTUVyNXlsc0V3enZNN0ItSnE?oc=5",
+   "source": "Cageside Seats",
+   "date": "2026-12-26T06:00:23.000Z",
+   "topics": [
+    "cargill"
+   ]
+  },
+  {
+   "title": "Rumor Roundup (Dec. 26, 2026): Bayley’s big choice, Stephanie Vaquer, Jade Cargill injury, more!",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWVR1Sk9pUDlMOTF6czhuN01pM3M0UEZDdDJSdmpLcGViSWR1Sk4taWRPNzF4bVpiNlFRWXRZeUZmUU5kUzk0b1hsZkllb0JOSXBmZlVKQndYNFFycnE2UUliN3JNTjlpb0VxNGhxd2xldHo4QWgyWjFhS1JLbzNHYjYwb1dfQ1doNjNVS1RMMzYxZl9Vdi1nbVdBMm16d2Q3alN0VHhRRTlJTXlhVS1lanViSFRtWENnc243Z2VraUZEUk8tbl8yTUVyNXlsc0V3enZNN0ItSnE?oc=5",
    "source": "Cageside Seats",
    "date": "2026-12-26T06:00:23.000Z",
@@ -79,6 +133,15 @@
    "title": "Browns Make Unfortunate Tyson Campbell Decision Before Ravens Game",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VUc4SjdDSk5YNjcweGJJa1NhdDkwTXp1ejU4ZExMYUtWTFU3Z0Q1WHpHSkM4VlhrSER0Nkw5czVCZW1FSXZqeTVTdHNCXzJEczM3bjV6enEwVzZkd3Z0N2x3MmNoSnowSk5vVlJ0bVFHTHU0Tnc?oc=5",
    "source": "Athlon Sports",
+   "date": "2026-12-25T22:29:59.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Browns Rule Out Tyson Campbell, Mike Hall Jr. Before Ravens Game",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjVKUk9YRlRMY0Y3R0tYeS1yRHZ2U3dESW50U0FjcHJ5eFVKcmxXNTJMZVo3WVdzMFhUeVJhTmlBNWVxLXlJbGNSRnA0ZUVjN1V5WFJzOHpzc2lZRkpJNW9VU0h3M2gydldZUDEweFFnZnlxR01oUjQ4QjZ4bDFVT18zU2dCRm9nVFR1cQ?oc=5",
+   "source": "Yahoo Sports",
    "date": "2026-12-25T22:29:59.000Z",
    "topics": [
     "protein"
@@ -1777,69 +1840,6 @@
    "topics": [
     "usda",
     "protein"
-   ]
-  },
-  {
-   "title": "Cyberattacks on supermarket freezers spoil food, raising alarms for U.S. grocers",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM1cwcDg5Mnd4ZHRTVC1JRGg2LTlSX0FubmV2QlItQTlmOWJXelJSRUJyVnU3c0FPSUpHMHp5UHVpYzNudUlMNFlIa2ZoR1BZSnNGUnljRmtHa0pvMnZmbElhemxESGZvczBkaGtjVzNxYkpKZDE5ZUlmR0gwTERza2IwN0NkdFJDRzV5Rks1czFZeU5ZY3pYOUpRN0VBczRyRmhSSlhJVlRvNFd3QjhNcQ?oc=5",
-   "source": "WRGB",
-   "date": "2026-12-22T12:51:57.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Cattle prices lost 18% from record highs despite tight supplies heading into 2027",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1c3aWNEQi1mWWJIR1hkOFJLc2xkVDFIVEFjb1M3WFRmUk4xbUc1ME8yR1pVQ0pWMElwWGFHR3NqcGZHTm5vZXNTUFh0OXJsX1FzNXpXT1pLbUhYaUJhRWdhSjVhcjQ2dEg4TmFzdUx1Y0hKWWpTSVlQd0RWWUpQdkJYbjVQNl9tTmMyNDlMU0U5bTN2Qnpr?oc=5",
-   "source": "AgroLatam",
-   "date": "2026-12-22T12:40:41.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Inside Look with Tyson Alger and Ken Woody: Getting ready for the Alamo",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT0p6NFBvNnFsT0h6R09rc0JUS3dOeHJkRURLWl9DMGxWR2xDRkJtcjdWU0tNYU9sYkNMU2JmX016cUFxZ2FmbG1SVjZ0azJrVkhudTI2eURIM3V4V3MtanJrd3BxbVFsY0gwS3ZFUl9xSXU5LU5nTGNUWDNOZXFSeGxtcnlhSGlpY1BFUFBZdUU3NWVWc2kwUFZjcklYVnlYcS1PTTVyWmFKaFZieXpJWHZGbkpoazZLWVhCU1UwS2lmZWFfc3JhVXRiTTI?oc=5",
-   "source": "Lookout Eugene-Springfield",
-   "date": "2026-12-22T12:34:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Cattle Markets Analysts Share One Word to Sum Up 2026 Cattle Futures",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjI0Z2ctcW4wVGFMWTVWZEJ5dUctZVVGVWFhbHliWlN0dHZubTl1dXBfZlBPUm5WRHJEQURPWk41U3NabWtQUWlBTm92NTRkdW1JX2ZUVDVLcTM1LTJUQi1zX0NDZFFNdVNlNE5Nc1pwc2RVRmVBc01VeFhrdUxVakZBdE9icDJXSGR1NGwwMDR2OUtyRzNUTEFQTkJqOFpuWEVuUzVkVDk?oc=5",
-   "source": "Successful Farming",
-   "date": "2026-12-22T12:00:00.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "How New World Screwworm Spread Across 3 U.S. States in 2026",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQazlCMUgzS3ZsUnJxVW9WWVpuOGhvdmd5UFVBN2ZHSV9TM0x4dEV5UjBkSFNlc1lFeElnNzV3M1pEOFJpUnFnZjNQUk41N1pwM1RUWEJzaDV0UElUd1p3Z0V0Z0NqN1AxY0gyUGVuYTVpeWNvcEx3NExmbDM0SGMwel9OMWY5WHgyeHZiWHlvMHZ3YWliOEFzaHVwMA?oc=5",
-   "source": "Successful Farming",
-   "date": "2026-12-22T12:00:00.000Z",
-   "topics": [
-    "usda"
-   ]
-  },
-  {
-   "title": "Imported Beef Prices Climb as Korean Beef Costs Soar",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVExPc0xpVThzdWs1R2RJZTRvMWYxSG5UWkJzQmYyRnNlZ2dLLU9kLURxTHZLQmlQMlY0OTRjNml5b2xUbGpPQkxYcnd4eGZzRkU1XzVlR1k1WHNSVDVnYkNpRUY0WU5xNEFrdDJ5dFlWWWRHd3ZmVTNnbFRkeUhGeGNfa1FLQmNMaU4yaHVnZzZIWjdSaFVUN0NR?oc=5",
-   "source": "Seoul Economic Daily",
-   "date": "2026-12-22T11:52:27.000Z",
-   "topics": [
-    "beef"
-   ]
-  },
-  {
-   "title": "What’s on the Menu for 2027? Five Foodservice Predictions to Watch",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0JTeFBBV3lTd3I4RGFjUG9OWFczdWZ5NnZrMWVBU0dRZ3AyMUIwaHg4RjJBaW5QUHNkNGl3ZzhXVHhwb0FtSU1SS0Q0aHVmTE8yN3RKeVlYcEYtcmhEM1VDYm9PcklwUnF4R1NLRHNwWU9zVndJaW9vSU1vMVVfZWtPWGl6azlQZG52MV9XWTM3VHpmOWNlQnRuZ0lQcU0zY3F1RFc5WQ?oc=5",
-   "source": "Modern Restaurant Management",
-   "date": "2026-12-22T11:03:00.000Z",
-   "topics": [
-    "deli"
    ]
   }
  ]
