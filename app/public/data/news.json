@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:30:14.075Z",
+ "updatedAt": "2026-12-26T01:18:28.310Z",
  "topics": [
   {
    "id": "beef",
@@ -103,6 +103,15 @@
    ]
   },
   {
+   "title": "Weekly Boneless Beef Sales: USDA Report for Dec. 25, 2026 - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oWXFCOGNBNktGQXRYQjRtVE5aWWNOTk5PQjktZnNwMUR3dlJUbnJoczZCMGZEbXlmMnEwUGxXVS1EdDFEQmJDSVVVZUoyLU1LUU9yTGZkQmdRaVJCUU1QajJFbGotU2Nnckxhcm9ienlWak1yTGoycQ?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-25T18:01:35.000Z",
+   "topics": [
+    "usda"
+   ]
+  },
+  {
    "title": "The Oscar Mayer Deli Meat That Deserves To Be On Your Sandwich More Than Honey Ham And Smoked Turkey Breast",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXBVTlNZbjJQLV9EZ1hUd2RscDA5TUNSU2VlNC1maVprTEx2VzRUbGJsZUNSRllSTjN5NGFFeGJvdG9qb01yTWY5ZDZKVmNUWHY4Uk9OdWNxQlR1cDFWSmltNnN0MDVLRTU0RS1mY0h5WWJmNjUwNzBLbVRFdGxhb0hWc09ySlJDLVZOUHRpSWtzNWVYaW1pRmpwNFJJUQ?oc=5",
    "source": "Yahoo",
@@ -196,6 +205,15 @@
    "title": "5 Chefs Agree: This Grocery Store Has the Best Prepared Meals",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUFxRGt1ckxYMmxxdHdpekJUekxoV2ltYWZQMlctUXpuZW4xTV9TRDFWTEpfSWVIRVQ3d05xTTVOQVpNVzBaeE9kT1pFS0RtUTVhM09ndU1vN19zTklSMlZPeW5wVGNVVTd3bEJodU1wT0FmRGloWVVxTFlKczZsdw?oc=5",
    "source": "Allrecipes",
+   "date": "2026-12-25T13:00:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Prices for 3 supermarket staples dropped in November (Business Matters tracker)",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWdZZ1d0YzRDNFdUN2FjRjVONXJreFFOUlppNzFIQ1ViSXowd0Z4clZVSjF5NkdjbUJ5bmhPUGo1WXlENDMzV2pBcG8wTmVFOVBpQzFFWnlYa2xQekFtZlVNOW1fRW5YZjVsX01KZEFMdG1xRmI1ME82TWEtZndiU1hsY09oc0dKbWR0Z3E2aDFHOEpsdnlHWHRCUkJpRDdzaWJDYTdmT2V4eVhlSE92YkJRZzBiTkpUcHRJZ0NUZy1HTFRhM1dFd1JzNVB6S2pMclpjNWVn?oc=5",
+   "source": "Syracuse.com",
    "date": "2026-12-25T13:00:00.000Z",
    "topics": [
     "grocery"
@@ -1821,24 +1839,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYmdBa2RHbERlWkxfYWhfaHBrTnhvOUJOUTgyTWlqblZLd0xYRUdDZlpULTN1Q0ZtTUwtaFhzbHJ2eXlwQ1RpbTBveV9aM1BLdEJXalR1Zkg3ajQyUzl6SHhsLU95UHhNaEhnN015V0xGM3lmTnA1aGM4UGNuUlh4VlBhTXpIOW8?oc=5",
    "source": "Food Ingredients First",
    "date": "2026-12-22T06:49:55.000Z",
-   "topics": [
-    "usda"
-   ]
-  },
-  {
-   "title": "Fan Accuses Jade Cargill Of Cheating On Her Husband; WWE Star Issues Response",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJRUMzSW5LUjdzaEdfQllBSTI2ZGJBTXJfeHBpdnhIX0ExdHdyV3ZabHA5MF9jVll4ekhOWG45eVNYRVNuYmRSNWVaN2QxVXlNTU5TazVLaVRhY2Q0c0w0OENKa2RDZnJDUWJtSGJMS1pvc0pmWjhvNjFkQUNZQQ?oc=5",
-   "source": "ITR Wrestling",
-   "date": "2026-12-22T03:59:00.000Z",
-   "topics": [
-    "cargill"
-   ]
-  },
-  {
-   "title": "Central Texas rancher hopes USDA meatpacking investigation encourages consumers to buy local",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlpIeUoxZ2F0NTNnOWxZdFNpZjlvLWlHRVEzMGxNNlI1d0pyMmJkd2ZBSmRfOE5uenVHdXcyakR2a2RfN254Yks3VElJODVIdW1IczJVNEFRbVlaOFA5Z2JnTXdjMDd1N2VUSXZaTFN0SlA5VXowUnRmdzdPUU9ybUpYNnVUOHQwN2o0cnoxU0REQzg5WjB3aXpOYWxmWmRyZkt4bWQxQ01tNHZCVk1WUldjTFpoNkdOUzYyNg?oc=5",
-   "source": "KXXV",
-   "date": "2026-12-22T03:08:45.000Z",
    "topics": [
     "usda"
    ]
