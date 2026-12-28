@@ -1,22 +1,29 @@
 {
-  "updatedAt": "2026-12-20T21:30:00Z",
-  "weekOf": "Dec 20",
+  "updatedAt": "2026-12-27T21:00:00Z",
+  "weekOf": "Dec 27",
   "takeaways": [
-    "Holiday value bundles are the retail story: Walmart's $35 ham basket feeds 10 (through Dec 24) and Wegmans has a 12-serving ham dinner for under $5 a person (through Dec 26).",
-    "Beef inflation eased to 0.8% in November per Circana, though still 4.7% over 52 weeks; ground beef was 39% of beef dollars ($1.3B) with pounds up 0.2%.",
-    "BLS ground beef averaged $6.76/lb in November, flat with October and under August's $6.92 record; Choice cutout was about $367/cwt on Dec 14.",
-    "Cocoa rebounded to about $5,575/t on Dec 18 (+7.2% on the month, -4.6% on the year) even with ICE stocks at a 2.75-year high.",
-    "Nothing verified this week for Aldi, Food Lion, Price Chopper, Foodtown or Giant Food ad prices; their ad pages could not be read."
+    "Retail is shifting from holiday ham bundles to value: Walmart's CFO says grocery share gains were among its highest in three years, while Albertsons says it must cut prices.",
+    "Beef is still pricey but flat: BLS ground beef was $6.76/lb in November (record $6.92 in August), and November CPI had steaks +5.5% and ground beef +3.2% year over year.",
+    "USDA opened a compliance review of JBS and National Beef on Dec 9 under the Packers and Stockyards Act; no wrongdoing has been found.",
+    "Cocoa hit an 8-week high of about $5,760/t on Dec 21 and was $5,700 on Dec 25, up 5% on the month but down 4% on the year.",
+    "Aldi plans a national line of ready-made meals (single-serve under $8) arriving by January 2027, which is a prepared-foods signal.",
+    "Nothing verified this week for Walmart, Food Lion, Giant Food, Price Chopper or Foodtown current ad prices."
   ],
   "chains": [
     {
       "chain": "Walmart",
       "items": [
         {
-          "kind": "ad",
-          "text": "Holiday ham meal basket (19 items, feeds 10) is $35, or $3.50 a person, sold Dec 1-24; GMA says it is down from more than $39 in 2025.",
-          "source": "Grocery Dive, Dec 18",
-          "url": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/"
+          "kind": "news",
+          "text": "CFO John David Rainey said grocery share gains in fiscal Q3 were some of the highest in three years; value-focused mass and club players were this year's winners.",
+          "source": "Retail Brew, Dec 21",
+          "url": "https://www.retailbrew.com/stories/the-grocery-industry-had-a-challenging-year-in-2026"
+        },
+        {
+          "kind": "news",
+          "text": "No verified current beef, deli, chocolate or prepared-food ad prices this week.",
+          "source": "No verified current ad found this run",
+          "url": "https://www.walmart.com/"
         }
       ]
     },
@@ -25,19 +32,13 @@
       "items": [
         {
           "kind": "price",
-          "text": "December price cuts include Choice boneless beef strip steak at $42.28 (save $2.35; per-pound price not stated) and Cumberland Gap semi-boneless ham at $45.37 (save almost $14).",
+          "text": "December price cuts (published Dec 17) list Choice boneless beef strip steak at $42.28 (save $2.35; per-pound not stated); check whether still running.",
           "source": "Mashed, Dec 17",
           "url": "https://www.mashed.com/2349134/kroger-essential-items-price-cuts-december-2026/"
         },
         {
           "kind": "price",
-          "text": "Holiday chocolate cuts: Lindt Lindor truffles bag $14.99 (save $2.49), Hershey's Kisses candy cane bag $5.99 (save $1.50), M&M's Christmas candy $5.99.",
-          "source": "Mashed, Dec 17",
-          "url": "https://www.mashed.com/2349134/kroger-essential-items-price-cuts-december-2026/"
-        },
-        {
-          "kind": "price",
-          "text": "Prepared items: Just Bare breaded chicken bites family pack $13.99 (save $2.99) and Red Baron frozen pizza $4.99.",
+          "text": "Holiday chocolate cuts (published Dec 17): Lindt Lindor truffles bag $14.99 (save $2.49), Hershey's Kisses candy cane bag $5.99 (save $1.50).",
           "source": "Mashed, Dec 17",
           "url": "https://www.mashed.com/2349134/kroger-essential-items-price-cuts-december-2026/"
         }
@@ -48,9 +49,15 @@
       "items": [
         {
           "kind": "news",
-          "text": "Aldi is promoting holiday entertaining essentials and seasonal treats for under $10; no beef, deli or chocolate prices verified for this week.",
-          "source": "Good Morning America, Dec 16",
-          "url": "https://goodmorningamerica.com/food/story/walmart-target-offer-deals-christmas-dinner-essentials-138936971"
+          "text": "Aldi says it will launch its first national line of ready-made meals: seven items by January 2027, five single-serve under $8 and two family-size under $15 (flavors include brisket and bolognese).",
+          "source": "Tasting Table, Dec 22",
+          "url": "https://www.tastingtable.com/2348107/aldi-changes-2027/"
+        },
+        {
+          "kind": "news",
+          "text": "Aldi plans to convert nearly 200 former Southeastern Grocers (Winn-Dixie) stores by end of 2027; no beef, deli or chocolate ad prices verified this week.",
+          "source": "Tasting Table, Dec 22",
+          "url": "https://www.tastingtable.com/2348107/aldi-changes-2027/"
         }
       ]
     },
@@ -59,7 +66,7 @@
       "items": [
         {
           "kind": "ad",
-          "text": "Holiday ham dinner for 12 (two 8-lb bone-in hams, sides, pie) is under $60 through Dec 26, with special ham pricing through Jan 2.",
+          "text": "Special ham pricing runs through Jan 2; the 12-serving ham dinner under $60 ended Dec 26.",
           "source": "Grocery Dive, Dec 18",
           "url": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/"
         }
@@ -69,22 +76,10 @@
       "chain": "Food Lion / Giant (Ahold Delhaize USA)",
       "items": [
         {
-          "kind": "ad",
-          "text": "Stop & Shop has spiral-sliced ham at 99 cents/lb and a feast for eight under $40, both through Dec 24.",
-          "source": "Grocery Dive, Dec 18",
-          "url": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/"
-        },
-        {
-          "kind": "ad",
-          "text": "Giant Company loyalty members can redeem 400 points for a free ham up to 14 lb by Dec 24.",
-          "source": "Grocery Dive, Dec 18",
-          "url": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/"
-        },
-        {
           "kind": "news",
-          "text": "Nothing verified for Food Lion or Giant Food ad prices this week; their ad pages could not be read.",
-          "source": "Ad page could not be read this run",
-          "url": "https://www.weeklyadpro.com/"
+          "text": "Nothing verified for Food Lion or Giant Food ad prices this week; holiday ham offers reported earlier have ended.",
+          "source": "No verified current ad found this run",
+          "url": "https://foodlion.com/"
         }
       ]
     },
@@ -93,9 +88,9 @@
       "items": [
         {
           "kind": "news",
-          "text": "Nothing verified this week; the ad page could not be read.",
-          "source": "Ad page could not be read this run",
-          "url": "https://www.offermate.us/price-chopper/"
+          "text": "Nothing verified this week.",
+          "source": "No verified current ad found this run",
+          "url": "https://www.pricechopper.com/"
         }
       ]
     },
@@ -104,9 +99,9 @@
       "items": [
         {
           "kind": "news",
-          "text": "Nothing verified this week; the ad page could not be read.",
-          "source": "Ad page could not be read this run",
-          "url": "https://weeklyadhunters.com/foodtown-weekly-ad/"
+          "text": "Nothing verified this week.",
+          "source": "No verified current ad found this run",
+          "url": "https://www.foodtown.com/"
         }
       ]
     },
@@ -115,15 +110,15 @@
       "items": [
         {
           "kind": "ad",
-          "text": "Target has no bundle but offers mains, sides and desserts from $1 to $5 in its Holiday Hosting & Entertaining Shop.",
-          "source": "Good Morning America, Dec 16",
-          "url": "https://goodmorningamerica.com/food/story/walmart-target-offer-deals-christmas-dinner-essentials-138936971"
+          "text": "Front-page circular beef prices: 80% lean ground beef $3.99/lb and boneless chuck or tri-tip roast $5.99/lb at Albertsons; whole ribeye roast $6.47/lb at Safeway.",
+          "source": "AgMarketDashPro (Buttondown), Dec 23",
+          "url": "https://buttondown.com/agmarketdashpro/archive/weekly-retail-winners-wednesday-december-23-2026/"
         },
         {
-          "kind": "ad",
-          "text": "Save A Lot has smoked portion ham up to $1.49/lb through Dec 27; Price Rite has two meals for 10 at $35 or less through Dec 24.",
-          "source": "Grocery Dive, Dec 18",
-          "url": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/"
+          "kind": "news",
+          "text": "Albertsons pulled full-year guidance in October and its executive chair said it needed to reduce prices; Publix reported a fifth straight quarter of falling comparable sales.",
+          "source": "Retail Brew, Dec 21",
+          "url": "https://www.retailbrew.com/stories/the-grocery-industry-had-a-challenging-year-in-2026"
         }
       ]
     },
@@ -131,28 +126,34 @@
       "chain": "Beef market (all chains)",
       "items": [
         {
-          "kind": "trend",
-          "text": "Retail beef inflation eased to 0.8% in November vs 4.7% over 52 weeks; ground beef was $1.3B (39% of beef dollars), with chuck pounds +5.0% and ribeye pounds -3.5%.",
-          "source": "Feedstuffs (Circana data), Dec 17",
-          "url": "https://feedstuffs.com/market-news/ground-beef-accounts-for-39-of-beef-dollars-in-november-2026-at-1-3b"
-        },
-        {
           "kind": "price",
-          "text": "BLS average 100% ground beef was $6.761/lb in November vs $6.755 in October and a $6.923 record in August.",
+          "text": "BLS 100% ground beef was $6.761/lb in November vs $6.755 in October and a $6.923 record in August.",
           "source": "Original Pricing (FRED/BLS), updated Dec 15",
           "url": "https://originalpricing.com/beef-prices/"
         },
         {
           "kind": "price",
-          "text": "Choice boxed beef cutout was $366.79/cwt on Dec 14, up from $355.73 in mid-November.",
+          "text": "Choice boxed beef cutout was $366.79/cwt on Dec 14, up from $355.73 in mid-November; 81% lean ground beef about $2.82/lb wholesale.",
           "source": "Original Pricing (USDA via IndexBox), updated Dec 15",
           "url": "https://originalpricing.com/beef-prices/"
         },
         {
+          "kind": "trend",
+          "text": "November CPI: uncooked steaks +5.5% and ground beef +3.2% year over year.",
+          "source": "BizPac Review (Daily Caller News Foundation), Dec 10",
+          "url": "https://www.bizpacreview.com/2026/12/10/trump-admin-probes-how-meatpacking-giants-pay-ranchers-as-steak-prices-climb-1670647/"
+        },
+        {
           "kind": "news",
-          "text": "Bloomberg reported on Dec 9, citing unnamed sources, that USDA is investigating JBS and National Beef under the Packers and Stockyards Act.",
-          "source": "Beef Magazine (Bloomberg), Dec 9",
-          "url": "https://www.beefmagazine.com/market-news/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe"
+          "text": "USDA Secretary Rollins announced a Packers and Stockyards Act compliance review of JBS and National Beef on Dec 9, covering cattle weighing and payments; no finding of wrongdoing.",
+          "source": "BizPac Review (Daily Caller News Foundation), Dec 10",
+          "url": "https://www.bizpacreview.com/2026/12/10/trump-admin-probes-how-meatpacking-giants-pay-ranchers-as-steak-prices-climb-1670647/"
+        },
+        {
+          "kind": "trend",
+          "text": "Fortune says economists see a sustained retail beef price decline in 2028 at the earliest, citing the smallest July beef cow count on record (28.45M).",
+          "source": "Fortune, Dec 4",
+          "url": "https://fortune.com/2026/12/04/beef-prices-record-high-cattle-herd-shortage/"
         }
       ]
     },
@@ -161,16 +162,23 @@
       "items": [
         {
           "kind": "trend",
-          "text": "Cocoa was $5,575/t on Dec 18 (+3.3% on the day, +7.2% on the month, -4.6% on the year); ICE-certified stocks are at a 2.75-year high and StoneX sees 2026/27 output down 9.6%.",
-          "source": "Trading Economics, Dec 18",
+          "text": "Cocoa hit 5,761/t on Dec 21 (highest since October) and was 5,699.94 on Dec 25: +5.14% on the month, -4.25% on the year (CFD-based).",
+          "source": "Trading Economics, Dec 27",
           "url": "https://tradingeconomics.com/commodity/cocoa"
+        },
+        {
+          "kind": "trend",
+          "text": "Dry Harmattan winds over Ivory Coast and Ghana are the cited weather risk; ICE-certified US stocks are at a 2.75-year high and StoneX sees 2026/27 output down 9.6%.",
+          "source": "Trading Economics, Dec 17",
+          "url": "https://tradingeconomics.com/commodity/cocoa/news/610740"
         }
       ]
     }
   ],
   "talkingPoints": [
-    "Chains are leaning on ham and meal bundles for Christmas; ask distributors what sold through and what deli and prepared items they need for the New Year window.",
-    "Beef inflation cooled to 0.8% in November but ground beef still moves volume; ask whether January features will lean on grinds and chuck.",
-    "Cocoa rebounded about 7% in a month; ask chocolate buyers whether they are locking 2027 pricing now."
+    "Holiday bundles are over; ask distributors which retail customers are planning January value features on ground beef, chuck and prepared meals.",
+    "Aldi's ready-made meals (single-serve under $8) point to demand for prepared foods; ask what meal-solution items their chains want.",
+    "Cocoa is up about 5% on the month; ask chocolate buyers whether they are locking 2027 pricing now.",
+    "Beef is flat but high and USDA is reviewing two packers; ask distributors how their retail customers are handling beef price sensitivity."
   ]
 }
