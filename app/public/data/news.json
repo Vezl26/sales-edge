@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T23:43:02.919Z",
+ "updatedAt": "2027-01-01T01:36:25.832Z",
  "topics": [
   {
    "id": "beef",
@@ -40,7 +40,34 @@
  ],
  "items": [
   {
+   "title": "Cocoa prices fall, but craft chocolate stays premium",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzBaYWFtUEEtYnR1V2R6eTFIcDJCMmg4aUZBNFFFUzlCS3ZUMDEzUUVMVVM2cDRqaGUyX0hGY0lVNDFDazVHeWFOWHhhZjF4bXNYNlY4VUVKcTJEVWJGU3VzSHdkRW91UWVNV3E2QmxVS3Iwalo1Qmd6VUJjaGFXY1BlUms3OFZWMVdlNzhHdEJqSWJhczcwM19YVTkxaHNKRFh0RW1HaXZrZjZiOFJHWtIBtgFBVV95cUxPTGJqcW42U2Q1WnczX3F2QVlyM3pWaENadXoyVnFqUWVuMURRVnNCR1d2V0ZkZkJHVnRrRHdhYm1oaUdJY1VHZ1dkU3VoUWZ6dkZuTk9QZWlGTlN4Z0gzOWplX0lNQmFoRlVZWmt5al85VVUzSWtGTkV5bm1TWDVwTG9JbFg5WHVsVjhqT2JZSFk0dkw4TUVac0FQVEN5clhsNWp3bXNlbUV2ZmxVdDlhdnVIcXJvZw?oc=5",
+   "source": "Livemint",
+   "date": "2027-01-01T01:30:18.000Z",
+   "topics": [
+    "cocoa"
+   ]
+  },
+  {
+   "title": "Tyson Campbell expected to sit out the Colts game; starting WR and CB added to injury report: Browns takeaways",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSlBhMnFaQms5NWthQlplQWRORmFtV3ZJUEpINjlqejEtM2tPVnlSNGZMbEJvYk9OdGpxd0I4Z2VBQ2tXYmFvN2RkZkg2QW53WHVGRHY2TmdJeWl4UVNDMlJ2T1BrYmR0M3JLVjk5SWxUekhfYnBSZDlaQTVKd01CZ2p4cXRXMGxQYURNX3E0dEYwcF91Z0VIYkJTeWJqdTJSTThoSFRKWnRjRkFDQjRvY3VjaWIyYTZGeDU4Z3hORHpMU2NueXdLNHJxTnpFLThCU2FoSkg4c0NPc1J5amhheHRMRG13ZUxBeXc?oc=5",
+   "source": "Cleveland.com",
+   "date": "2027-01-01T01:19:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
    "title": "Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions in food",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGJRTXJoMnBxbnVsbDJ3bVBubGxsWTA0eVRkRkZKbHExWmRiZDhGNEgyOXJZWHhpcXRiN0Jpc1dsVjJmTGpBZlBqRzlIRVh5V1Y4UzdNa0ZoY3BERXkzaEVvcVJjZWhFb0hSX3hKRUtDU2RKVE4tTE1xdURpX0ZNWTZ3TXc3SVlBTXAxOFhHTngyZzNGYzU2WHBWWC1rRXJBaFF5R3BXRDU4d2RDNzVFUzRHRW5VcVVUVUhub3FiR19XbUpSOV9CZjNjbzE4SlB4cVE0?oc=5",
+   "source": "New York Post",
+   "date": "2026-12-31T23:39:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Glamorous Russian hacker, 23, wanted for supermarket freezer attack that spoiled millions worth of food",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVGJRTXJoMnBxbnVsbDJ3bVBubGxsWTA0eVRkRkZKbHExWmRiZDhGNEgyOXJZWHhpcXRiN0Jpc1dsVjJmTGpBZlBqRzlIRVh5V1Y4UzdNa0ZoY3BERXkzaEVvcVJjZWhFb0hSX3hKRUtDU2RKVE4tTE1xdURpX0ZNWTZ3TXc3SVlBTXAxOFhHTngyZzNGYzU2WHBWWC1rRXJBaFF5R3BXRDU4d2RDNzVFUzRHRW5VcVVUVUhub3FiR19XbUpSOV9CZjNjbzE4SlB4cVE0?oc=5",
    "source": "New York Post",
    "date": "2026-12-31T23:39:00.000Z",
@@ -127,6 +154,15 @@
    "date": "2026-12-31T19:07:09.000Z",
    "topics": [
     "protein"
+   ]
+  },
+  {
+   "title": "Grocery Prices Up Again? Trade Down One Step Where They Jumped Most",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41eUNSLU9CSUx3Z2szMDJ4Y2hBV0NXN3pMVTYzU3RnR05PbXNab0VRbnluS3FqQ29VbVdoZGpGeHJUcDN2b3lpZ1FhNDVjR2ZGc0RsS190dUtXZTZSWFpLOA?oc=5",
+   "source": "Money Crashers",
+   "date": "2026-12-31T19:00:00.000Z",
+   "topics": [
+    "grocery"
    ]
   },
   {
@@ -1804,43 +1840,6 @@
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLU82aElNNE10NGNvMVYtclVHZGQyN1lSYTYxRWlITXJ6Smh4QUNzb0V3T2dlcFdNVVY0UjFDWWtCa1pROU81ZnJ3R0FGc250TkpMcHFWaW1EQXJOZTczMGVhN1dhMnVZY3poLVB0TElqWUJTQnlnUVpLeWlVYWt2bjRmcUF0bkpGRHdCYU1YNGVPUzNCMU56NVoxLXhRVnZVbi1naFkzeTZGQnAtQ1pUTU81VGRSbVRjdVRoQWNjT09LamlLSHRILVlfOUJaV2I5MWNrMW1yMDhOLXRxN292VXE3RW9yNTItVm9DcHJFbVEwcEliTGcxbnA0SEJHUUJySXc?oc=5",
    "source": "Operation Sports",
    "date": "2026-12-28T21:30:00.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "U.S. red meat industry was hopeful to see U.S.-China trade extension",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTFp2TkRBUE1BNVNoekRpZWtQeW1jT1FwUHBwWDFoQ1I2c1FURGlPZVlBMTFOQjRPSllkOXZxRndNWnM0ekJaMzRGdlA5UUF5TjVRMXdtXzNsV1ExbVlqVkJ6dVRlanNlNkI1VWZqckQyQzFRNmhMNG1UaHh4WXlnY21GXzdNOWFQTU50VEJOckZsT1Zmb1haYlludVVqakd1ZjJwdk03YVptTzNo?oc=5",
-   "source": "Iowa Agribusiness Radio Network",
-   "date": "2026-12-28T21:15:27.000Z",
-   "topics": [
-    "protein"
-   ]
-  },
-  {
-   "title": "Why Supermarket Shoppers Warned Melissa Gilbert About LITTLE HOUSE Co-Star",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEx1aXFyaERRQUZkTGU0RUNUVlg4bDdLMkowOEhpeDVoTEVrVUZ1SGY0ZENUdWF0UmN0R0xCdmp4TDVZMDhLR1lrN051VkxhYVlQcERFV05nS1BmRWxrNHo0V0xybGNtZUVrSEktM1RtaERnMUlyMjE2SDdiZVcwZ2FidkZ0T3o3UTdYaVdGNEJ1bmRuVGYtV0ZnYlh0SzhyQ2tvOWpnVGtJeXg0?oc=5",
-   "source": "Movieguide",
-   "date": "2026-12-28T21:06:49.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Wholesale ground beef prices are falling. Will grocery shoppers see the savings?",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmViRHp4YVlNWHdjY3FybFN4VXhzbDF0SUo0aHJsYjNDRjYzcFpjMWpoSTdLd0h6REhWTVlKYXhybE5ZS3gyZ1RxT2NiTkh3Z3liNjRVTlprX1o4YXFNVzJzYVhsTjdSLVdiNF9JZ21IZGE5dUhtVDFIYmFVU3lSZHN4Q29xblB5Zlg2bE5YSlFkLVZVeXJQdEN2R1RJRXBLblRZME5yQUwwTUl5MUFGWFg5VQ?oc=5",
-   "source": "Rural Radio Network",
-   "date": "2026-12-28T20:26:08.000Z",
-   "topics": [
-    "beef",
-    "usda"
-   ]
-  },
-  {
-   "title": "Tyson Bagent Joins as the Chicago Bears Are 1 Game Away from Taking the NFC North AGAIN | CHGO Bears",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGFRTFZoMVZqQzhYX1FicjZtbHZhMXNRUXM2OHVUU0FHM1lFSlJHZmhiSV9fWEJmUnc2RG1NY0p0Rzc2S1NfS1RMWENkUFZHRlJINWpPbFRRUEFMZzZVMi0xSDJuRzNRTmIxNmUxZXhKTE1RUnNzei1rR2RXVDNUQkk0X2J2SVlTQ2xHaHlMVDUwT0FtTTNhbjZYWUdiaC1xNERHRlpIYW43bG9KQXJWWWp5dThSTENmR1dTdWV2NFFOY0NJTC03YjRSejY?oc=5",
-   "source": "BVM Sports",
-   "date": "2026-12-28T19:39:03.000Z",
    "topics": [
     "protein"
    ]
