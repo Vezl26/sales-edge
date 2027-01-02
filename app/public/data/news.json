@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T23:50:19.713Z",
+ "updatedAt": "2027-01-02T01:34:20.094Z",
  "topics": [
   {
    "id": "beef",
@@ -39,6 +39,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Noah Cates, Tyson Foerster score as Philadelphia Flyers beat San Jose Sharks to snap 3-game losing streak",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3NmZ1JzN3oxVEdneG1nbW5BVFlfVWQtdVN3emZXeDVmcS1fdVR4UVdqZ2VaZ2VRQ1JmOC1zZkhHTmFWeDFMdzVidGwtXzBmVmQwb2NGZ1pBSlpzXzBIMFpPWDl4WWhNc3NrODAybDZtd0VsWU1NVTc3YWlEeVdPaEF2c3pTTC1ibTJYTVZMU0s2ZWg0TGc?oc=5",
+   "source": "CBS News",
+   "date": "2027-01-02T01:01:14.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Cavs vs. Hornets injury report: Jarrett Allen, Jaylon Tyson questionable",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2NodElqcGplRkYzRTJrNkN0YXZDUDNEbWxmRFV4U2FYWVFFMzFQbktvSk5jNXViNDA3NjJjUkp2bUQ2OTQteU1sc1poTlp4Q0U1amtONkVEV01FOE9zYVBHNUYxWkNmTmJfUk1jSm13WkdzYmVBWW5CME02Q0NFeGt4c050bHY3dTBWX3NJNDYtY0I0TUVhaFQtVlM2emI5eU1SVzE2Q3NKVU9ZRHc?oc=5",
+   "source": "Cavaliers Nation",
+   "date": "2027-01-02T00:53:54.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
   {
    "title": "Tyson Foerster nets goal for Flyers",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3d5VWRzMWRoaW5PU2p0RFJHc3hIQkp2OTFqMXlFWnN3M2RzZGNhOFBIM1VPdFFaeUlJbG5PTS0tQVBsZnB4R193TUF5by00UU56aXkxSlctUnd4aXN5UXhMLWhJcXU0XzFOM0lLc284N3djQkNmMTVDUE9kTDRKODVwMA?oc=5",
@@ -116,6 +134,15 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTBDX1pkSTkyVTd1V3hiWDRKOWIwX0lEX1MwelAzMG1zMmU2N0stdmwzX3NHVUt2dUp0eVlNN3lFanlJVWszdU5zRW84eWRNMS1KQndSdTB4YURQMFUyMm5GeldOOUNJZ1REMGFxdnh6bFBQYUU3TGtsbFBBc2lxQ0xDQ1hibzBaNURMQjBRbERsYmFfYXZtdFZJSy1pU2U4NVk1N3JFWWgxaEh0SWpNSGpRSTVTNXZXWGtuSDNn?oc=5",
    "source": "Dawg Pound Daily",
    "date": "2027-01-01T19:30:00.000Z",
+   "topics": [
+    "protein"
+   ]
+  },
+  {
+   "title": "Grant Delpit questionable for Week 17 against the Colts | Injury Report",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc1ZSNGtKSXVFM3MzakFsQUQ1UTVJWHNRaDRnbXluU0xtdGlUdUY2ZGswZm1YZG1YYnNVX2xnZWRKRFQwTlZ0WlBBZjJTVUU0eVk0c3JaeE9ndzhSYlpPVlV0VkRydXEwUUJyRDFoRmpuWmQ2RkIxZzRqNV9lTG05eElVWF9ycmItX2JmWXdVUm1YWUYwSHBvRnZNQUdZVURFR0IzUF9GUUZZdw?oc=5",
+   "source": "Cleveland Browns",
+   "date": "2027-01-01T19:02:31.000Z",
    "topics": [
     "protein"
    ]
@@ -1812,33 +1839,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU5PRTlWTlR2S1NOWFl0VnNzWjBFQ20yUXNtb0dTVk41Yi1GVlN5aUFNWTBFVXc2czJ4X3dZNi1Zc3FrM1QwMEtYT1c4VEdDWm9Gamh2VGVsNVFaOTBQeGRNUmRkMG5oNGZQejlnMmt0S012Nlk5ODVObmtZTmFBdl9qNzFFNEVW?oc=5",
    "source": "Brownfield Ag News",
    "date": "2026-12-29T15:22:11.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Cattle futures higher ahead of cash trade",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTjFDLWQ3R0U2TDZfVlpsYjV6UG9UdHZpZERTMnVqcHB6Y19zS3UyZzJtejFtTHd3LTVfcVdOdTJWdE1PNDc1aFJFTURjYm1UYXMwZUxRWl9feFJXbnIyd29OZGMxekxoOE8tUkRPWTRXRE1lazFuajlKMnFYc09DMWxsdlI?oc=5",
-   "source": "Brownfield Ag News",
-   "date": "2026-12-29T15:14:14.000Z",
-   "topics": [
-    "cattle"
-   ]
-  },
-  {
-   "title": "Grocery prices are shocking Northeast families. Is there a solution?",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDYzM3c4Unh1LUgwNDNyNmVGMGY1Mkk1UHRaZmJvcUFtTWs1RXJ1VFlEYXk2bXdnMnYxUllwbmh5MkZCeFlSMTdxR3pPVmtIck4wNGZDVG5Hc0hwX3FUdVJRNUpyWVIyc3FrNmg2YTRIWU52aE9CMnJNNjNUOXBLb1J0NTNmSXNnLWNsc0N4ZUxScWVHeVdVTFlneE5qNHNEX2JKNHpEUm9yRW1VT3RTSUtFWGxOTDBPNTBpM1lWSXNRR05ad0ZDNQ?oc=5",
-   "source": "The Providence Journal",
-   "date": "2026-12-29T15:05:00.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Why You Should Bet on Live Cattle Prices Moving Even Higher from Here",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkt5bU1heHVITkZSX1hMRGQ2ZGc2TGROWU1reFFqRnZNbV8tRlZHbS1nZldSQTg2NlZ6Yjd4VFdlSkxLTTh3QWpZeGZwNVJQcWwzUnFxVU5PYXh3Wi1JTnhVTGtYRUx1ejRialAwY1NLZzBXVDhJajhaeVN3ckVMSi14ckRRWlQ0M1NfOXNnS2ZFTlFZUnJEcjhwUDR0NTRsMmRzMXZ3ZzNjZ2djdEJIdmk1dw?oc=5",
-   "source": "Barchart.com",
-   "date": "2026-12-29T15:02:21.000Z",
    "topics": [
     "cattle"
    ]
