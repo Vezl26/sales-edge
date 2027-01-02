@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T01:34:20.094Z",
+ "updatedAt": "2027-01-02T06:43:15.293Z",
  "topics": [
   {
    "id": "beef",
@@ -39,6 +39,24 @@
   }
  ],
  "items": [
+  {
+   "title": "La Morena Supermarket signs on as U-Haul dealer",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUFscWxoYUdSaXVFNDlzZ2lmdGNrdTFlZmt2VGJ3UVFoYURvWlEtYjYtZFpQUlNsb0F1dVlPUEVqamlKV3dsdUk4TFRpSEdxTzJtR2thMWFMX2kwOTdiVDhVZ1R3aEFOcnpoaXNrNE92Z0hoZWVLZVpzRGlJWGt2d090UkFwU0h6blUtNkxGXy0?oc=5",
+   "source": "The Republic News",
+   "date": "2027-01-02T05:42:00.000Z",
+   "topics": [
+    "grocery"
+   ]
+  },
+  {
+   "title": "Make or break: Inside Fonterra’s big bet on foodservice in China",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWEFkSjUyVl9LNEh2eVEyWFBwTHdjMjBFNi1JU0xxTzkyT3BLY2JBSTRTeUsyX0R1NDlsRUdtVFhYQWRsVmltSy1mcE92UzZBREFpek9LOFpUQm9PYVB1MkRLMEh1OXBlX0N5a3BNQVZLNkcyMGRTMWdteXVCM3V0RjdvTHlFZ0c1T1RHbVRacmJuWDNsUHN6YmFtVF81TUc4S0wxWXU4cWtpM1J6V09RUUpFUC1hWmpnTHB0QjRONkVMdXV0N3A4azI5bXUtMmx6WTlqeVJVT2hTMy1wZjM1VFQ5UjFBa2htSUpDZ2xQMDFBS1FqcGpwSm9sNzJPYUx2MXlzY2ZzckpONEtfR0NzbUFB?oc=5",
+   "source": "NZ Herald",
+   "date": "2027-01-02T05:01:55.000Z",
+   "topics": [
+    "deli"
+   ]
+  },
   {
    "title": "Noah Cates, Tyson Foerster score as Philadelphia Flyers beat San Jose Sharks to snap 3-game losing streak",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3NmZ1JzN3oxVEdneG1nbW5BVFlfVWQtdVN3emZXeDVmcS1fdVR4UVdqZ2VaZ2VRQ1JmOC1zZkhHTmFWeDFMdzVidGwtXzBmVmQwb2NGZ1pBSlpzXzBIMFpPWDl4WWhNc3NrODAybDZtd0VsWU1NVTc3YWlEeVdPaEF2c3pTTC1ibTJYTVZMU0s2ZWg0TGc?oc=5",
@@ -145,6 +163,15 @@
    "date": "2027-01-01T19:02:31.000Z",
    "topics": [
     "protein"
+   ]
+  },
+  {
+   "title": "23-Year-Old Russian Woman Wanted for Allegedly Hacking Supermarket Freezers Across Europe",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeS1EbjcwOUoxTk5pM05VdlBDWEpSSFlmb3RRQXAtR1ZEZnlCMFRwVERnRDQ5MVFsakRpRHFmQ0VfYUM4T1d3TndYUnNDc2xDVkoyU05iOTd6eEhfUEVtSldzdGYxczNsU3BzY3ZraVVfWlFqU081c0dUV3plM0tlLTR3a0ZhN3hfV2g4LQ?oc=5",
+   "source": "Yahoo",
+   "date": "2027-01-01T17:32:19.000Z",
+   "topics": [
+    "grocery"
    ]
   },
   {
@@ -1814,33 +1841,6 @@
    "date": "2026-12-29T15:51:15.000Z",
    "topics": [
     "protein"
-   ]
-  },
-  {
-   "title": "USDA Introduces New Insurance for Beef Heifers",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjhIeTJrZGdXSWgtQzNRdVlKZG1VVHpYNzMzTEtDMFlxUWlyZEJVQ05DU3YwQlJrSVJ0c1lWS3RqTS1xN0RUamx3cTFuWkJPNnJRS09TZU9KQ3VLYkIycUpudmJaSGVEM1JCN29BdHM4UHFoMjZsM1ZBYkRGbkJRc3lrTDNxeF9uVE9QaE9SMDY4UEdVRHQ2dDlB?oc=5",
-   "source": "Farms.com",
-   "date": "2026-12-29T15:40:45.000Z",
-   "topics": [
-    "usda"
-   ]
-  },
-  {
-   "title": "Kroger expands Simple Truth lineup with high-protein deli meals",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcUtvd08zcFdCQXBXWVh5TV9JTlFVQkN2OFdlV3ZSbzRaYTlKYUlLM1NPZkFQa0VRZE1lbGpTQTJPa3RQQ0dhTDMzcFJCb3pzQVNTNEl4ejU4SUFVOFMzMlpBUmhsbkFwa3puQTROSDFNWGpjZ3RSbzZqQ05ZYjJlTkdGNFllTU1qV2lwVl90NzI0eDQya1BBcEdobXNfenZabEpSQTR6V1V6TlNTV3ZpN1lrUThQQQ?oc=5",
-   "source": "Supermarket Perimeter",
-   "date": "2026-12-29T15:29:21.000Z",
-   "topics": [
-    "grocery"
-   ]
-  },
-  {
-   "title": "Cattle futures higher of widespread cash trade",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU5PRTlWTlR2S1NOWFl0VnNzWjBFQ20yUXNtb0dTVk41Yi1GVlN5aUFNWTBFVXc2czJ4X3dZNi1Zc3FrM1QwMEtYT1c4VEdDWm9Gamh2VGVsNVFaOTBQeGRNUmRkMG5oNGZQejlnMmt0S012Nlk5ODVObmtZTmFBdl9qNzFFNEVW?oc=5",
-   "source": "Brownfield Ag News",
-   "date": "2026-12-29T15:22:11.000Z",
-   "topics": [
-    "cattle"
    ]
   }
  ]
